@@ -1,0 +1,29 @@
+---
+import { familyOf, paintUrl, WHY, type Index, type BrandSlug, type Why } from "../lib/paints";
+
+interface Props {
+	index: Index;
+	brand: BrandSlug;
+	no: string;
+	why?: Why;
+	/** 色名も出す */
+	named?: boolean;
+}
+const { index, brand, no, why, named } = Astro.props;
+const p = index.get(`${brand}:${no}`);
+---
+
+{
+	p ? (
+		<a class={`chip${why ? ` chip--${why}` : ""}`} href={paintUrl(brand, no)} title={`${p.name}(${p.finish})${why ? ` — ${WHY[why].label}` : ""}`}>
+			<span class="chip__dot" style={`background:${familyOf(p.fam)?.dot}`} aria-hidden="true" />
+			<span class="chip__no">{no}</span>
+			{named && <span class="chip__name">{p.name}</span>}
+			{why && why !== "official" && <span class="why-mark">{WHY[why].short}</span>}
+		</a>
+	) : (
+		<span class="chip chip--plain">
+			<span class="chip__no">{no}</span>
+		</span>
+	)
+}

@@ -1,0 +1,31 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "nuritsugu",
+	"main": "./src/worker.ts",
+	"compatibility_date": "2026-02-24",
+	"compatibility_flags": ["nodejs_compat"],
+	// 塗り継ぐ専用の D1・KV・R2(2026-11-25作成)
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "nuritsugu",
+			"database_id": "b53ee4a8-c747-4211-ba00-7ae3a8c9658b",
+		},
+	],
+	"kv_namespaces": [
+		{
+			"binding": "SESSION",
+			"id": "b11005dc992e4a7e9e38b7dc11a888cb",
+		},
+	],
+	"r2_buckets": [
+		{
+			"binding": "MEDIA",
+			"bucket_name": "nuritsugu-media",
+		},
+	],
+	"routes": [{ "pattern": "paint.napoblog.com", "custom_domain": true }],
+	"triggers": {
+		"crons": ["* * * * *"],
+	},
+}

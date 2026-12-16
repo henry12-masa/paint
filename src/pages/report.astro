@@ -1,0 +1,72 @@
+---
+import Base from "../layouts/Base.astro";
+import { addReport } from "../lib/reports";
+
+const MIN_SECONDS = 3;
+let state: "form" | "sent" | "busy" = "form";
+let error = "";
+let body = "";
+let thread = (Astro.url.searchParams.get("paint") ?? "").slice(0, 40);
+
+if (Astro.request.method === "POST") {
+	const origin = Astro.request.headers.get("origin");
+	if (origin !== Astro.url.origin) return new Response(null, { status: 403 });
+	const fd = await Astro.request.formData();
+	thread = String(fd.get("thread") ?? "").trim().slice(0, 40);
+	body = String(fd.get("body") ?? "").trim();
+	// 自動投稿よけ: 人には見えない欄が埋まっている、または開いてすぐの送信は、受け付けたふりをして捨てる
+	const tooFast = Date.now() - Number(fd.get("t") ?? 0) < MIN_SECONDS * 1000;
+	if (fd.get("website") || tooFast) {
+		state = "sent";
+	} else if (body.length < 5 || body.length > 1000) {
+		error = "内容は5文字以上、1000文字以内で書いてください。";
+		Astro.response.status = 400;
+	} else {
+		state = (await addReport(thread, body)) ? "sent" : "busy";
+		if (state === "busy") Astro.response.status = 429;
+	}
+}
+const openedAt = Date.now();
+Astro.response.headers.set("Cache-Control", "no-store");
+---
+
+<Base title="誤りを報告する" description="塗り継ぐの色番号や対応の誤りを知らせるフォームです。" robots="noindex">
+	<header class="band intro">
+		<div class="frame">
+			<p class="eyebrow">Report</p>
+			<h1 class="intro__title">誤りを報告する</h1>
+			<p class="intro__lead">番号の対応が違う、色見本が実物とかなり違う、文章が間違っているなど、気づいたことを教えてください。</p>
+		</div>
+	</header>
+
+	<section class="band section">
+		<div class="frame">
+			{state === "sent" && <p class="report-done" role="status">受け付けました。ありがとうございます。内容を確かめて、必要なら表を直します。</p>}
+			{state === "busy" && <p class="report-done" role="alert">ただいま報告が集中しています。少し時間をおいて、もう一度お試しください。</p>}
+			{
+				state !== "sent" && (
+					<form method="post" class="report-form">
+						{error && <p class="report-error" role="alert">{error}</p>}
+						<label class="field">
+							<span>メーカーと番号(分かれば)</span>
+							<input type="text" name="thread" maxlength="40" value={thread} placeholder="例: Mr.カラー C33" autocomplete="off" />
+						</label>
+						<label class="field">
+							<span>内容(必須)</span>
+							<textarea name="body" rows="6" maxlength="1000" required placeholder="例: COSMOの候補に載っている番号は、色がかなり違うように見えます。">{body}</textarea>
+						</label>
+						<label class="report-trap" aria-hidden="true">
+							<span>入力しないでください</span>
+							<input type="text" name="website" tabindex="-1" autocomplete="off" />
+						</label>
+						<input type="hidden" name="t" value={openedAt} />
+						<div class="bulk__actions">
+							<button type="submit" class="btn">送信する</button>
+						</div>
+						<p class="note">返信はしていません。名前やメールアドレスなどの個人情報は書かないでください。送信内容はサイトの修正のためにだけ使います。</p>
+					</form>
+				)
+			}
+		</div>
+	</section>
+</Base>

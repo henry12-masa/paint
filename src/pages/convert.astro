@@ -1,0 +1,112 @@
+---
+import Base from "../layouts/Base.astro";
+import { BRANDS, WHY } from "../lib/paints";
+---
+
+<Base
+	title="説明書の塗料番号をまとめて変換"
+	description="プラモデルの説明書に書かれた塗料の番号を貼り付けると、Mr.カラー・水性ホビーカラー・タミヤ・ガイアカラーの対応番号へまとめて変換できます。"
+>
+	<header class="band intro">
+		<div class="frame">
+			<p class="eyebrow">Bulk convert</p>
+			<h1 class="intro__title">説明書の番号をまとめて変換</h1>
+			<p class="intro__lead">説明書の塗装指示にある番号を貼り付けてください。改行、カンマ、空白のどれで区切っても読み取ります。</p>
+		</div>
+	</header>
+
+	<section class="band section">
+		<div class="frame">
+			<form class="bulk" data-bulk>
+				<label class="field">
+					<span>説明書の塗料</span>
+					<select name="from">
+						{BRANDS.map((b) => <option value={b.slug}>{b.label}</option>)}
+					</select>
+				</label>
+				<label class="field field--wide">
+					<span>色番号</span>
+					<textarea name="nos" rows="5" placeholder={"C1, C33\n8\nC110"}></textarea>
+				</label>
+				<div class="bulk__actions">
+					<button type="submit" class="btn">変換する</button>
+					<button type="button" class="btn btn--ghost" data-copy hidden>結果をコピー</button>
+				</div>
+			</form>
+			<div data-result aria-live="polite"></div>
+			<p class="note">
+				印のない番号は{WHY.official.label}、「規格色」は{WHY.standard.label}、「名前」は{WHY.name.label}です。対応のない番号は「—」になります。そのときは番号のリンクから色の系統をたどってください。
+			</p>
+		</div>
+	</section>
+</Base>
+
+<script>
+	type Match = { b: string; n: string; why: "official" | "standard" | "name" };
+	type Paint = { b: string; n: string; name: string; finish: string; match?: Match[] };
+	const LABEL: Record<string, string> = { mrcolor: "Mr.カラー", hobby: "水性ホビーカラー", tamiya: "タミヤ", gaia: "ガイアカラー" };
+	const SHORT: Record<string, string> = { official: "", standard: "規格色", name: "名前" };
+	const form = document.querySelector<HTMLFormElement>("[data-bulk]")!;
+	const out = document.querySelector<HTMLElement>("[data-result]")!;
+	const copy = document.querySelector<HTMLButtonElement>("[data-copy]")!;
+	let paints: Promise<Map<string, Paint>> | null = null;
+	const load = () =>
+		(paints ??= fetch("/data/paints.json")
+			.then((r) => r.json() as Promise<{ paints: Paint[] }>)
+			.then((d) => new Map(d.paints.map((p) => [`${p.b}:${p.n}`, p]))));
+	const norm = (s: string, b: string) => {
+		let v = s.normalize("NFKC").trim().toUpperCase();
+		if (b === "mrcolor" && /^\d+$/.test(v)) v = `C${v}`;
+		if (b === "hobby" && /^\d+$/.test(v)) v = `H${v}`;
+		if (b === "gaia" && /^\d+$/.test(v)) v = v.padStart(3, "0");
+		if (b === "mrcolor" || b === "hobby") v = v.replace(/^([CH])-/, "$1");
+		if (b === "tamiya") v = v.replace(/^(LP|XF|X|TS|AS)-?(\d+)$/, "$1-$2");
+		return v;
+	};
+	const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+	const url = (b: string, n: string) => `/paint/${b}/${encodeURIComponent(n)}`;
+	let tsv = "";
+
+	form.addEventListener("submit", async (e) => {
+		e.preventDefault();
+		const fd = new FormData(form);
+		const from = String(fd.get("from"));
+		const nos = [...new Set(String(fd.get("nos")).split(/[\s,、,]+/).filter(Boolean).map((n) => norm(n, from)))];
+		if (!nos.length) {
+			out.innerHTML = '<p class="note">番号を入力してください。</p>';
+			copy.hidden = true;
+			return;
+		}
+		const map = await load();
+		const to = Object.keys(LABEL).filter((b) => b !== from);
+		const cell = (p: Paint, b: string) => {
+			const ms = (p.match ?? []).filter((m) => m.b === b);
+			const best = ms.length ? ms.filter((m) => m.why === ms[0].why) : [];
+			return {
+				text: best.length ? best.map((m) => `${m.n} ${map.get(`${m.b}:${m.n}`)?.name ?? ""}`).join(" / ") + (SHORT[best[0].why] ? `(${SHORT[best[0].why]})` : "") : "—",
+				html: best.length
+					? best.map((m) => `<a class="chip" href="${url(m.b, m.n)}"><span class="chip__no">${esc(m.n)}</span><span class="chip__name">${esc(map.get(`${m.b}:${m.n}`)?.name ?? "")}</span>${SHORT[m.why] ? `<span class="why-mark">${SHORT[m.why]}</span>` : ""}</a>`).join("")
+					: '<span class="muted">—</span>',
+			};
+		};
+		const rows = nos.map((n) => {
+			const p = map.get(`${from}:${n}`);
+			return p ? { n, p, cells: to.map((b) => cell(p, b)) } : { n, p: null };
+		});
+		tsv = [[LABEL[from], "色名", ...to.map((b) => LABEL[b])].join("\t"), ...rows.map((r) => [r.n, r.p?.name ?? "", ...(r.p ? r.cells!.map((c) => c.text) : to.map(() => "見つかりません"))].join("\t"))].join("\n");
+		const missing = rows.filter((r) => !r.p).length;
+		out.innerHTML = `<p class="bulk__summary">${rows.length - missing}色を変換しました${missing ? `(${missing}件は見つかりません)` : ""}</p><div class="table-wrap"><table class="match-table"><thead><tr><th scope="col">${LABEL[from]}</th>${to.map((b) => `<th scope="col">${LABEL[b]}</th>`).join("")}</tr></thead><tbody>${rows
+			.map((r) =>
+				r.p
+					? `<tr><th scope="row"><a class="chip" href="${url(from, r.n)}"><span class="chip__no">${esc(r.n)}</span><span class="chip__name">${esc(r.p.name)}</span></a></th>${r.cells!.map((c) => `<td>${c.html}</td>`).join("")}</tr>`
+					: `<tr><th scope="row">${esc(r.n)}</th><td colspan="${to.length}" class="muted">この番号は見つかりません</td></tr>`,
+			)
+			.join("")}</tbody></table></div>`;
+		copy.hidden = false;
+		copy.textContent = "結果をコピー";
+	});
+	copy.addEventListener("click", async () => {
+		await navigator.clipboard.writeText(tsv);
+		copy.textContent = "コピーしました";
+	});
+</script>

@@ -1,0 +1,51 @@
+---
+import Chip from "./Chip.astro";
+import { BRANDS, familyOf, labelOf, paintUrl, type Index, type Paint, type BrandSlug } from "../lib/paints";
+
+interface Props {
+	rows: Paint[];
+	index: Index;
+	/** 軸にするブランド。なければ行ごとのブランドを出す */
+	axis?: BrandSlug;
+}
+const { rows, index, axis } = Astro.props;
+// タミヤは同じメーカー内の互換(LP⇔X など)もあるので、軸がタミヤでも列を残す
+const cols = BRANDS.filter((b) => b.slug !== axis || b.slug === "tamiya");
+---
+
+<div class="table-wrap">
+	<table class="ptable" data-ptable>
+		<thead>
+			<tr>
+				<th scope="col">番号</th>
+				<th scope="col">色名</th>
+				<th scope="col">つや</th>
+				{cols.map((b) => <th scope="col">{b.slug === axis ? "同じタミヤの別の塗料" : b.label}</th>)}
+			</tr>
+		</thead>
+		<tbody>
+			{
+				rows.map((p) => (
+					<tr data-no={p.n.toLowerCase()} data-fam={p.fam} data-line={p.line ?? ""} data-name={p.name}>
+						<th scope="row">
+							<a class="ptable__main" href={paintUrl(p.b, p.n)}>
+								<span class="chip__dot" style={`background:${familyOf(p.fam)?.dot}`} aria-hidden="true" />
+								{!axis && <span class="ptable__brand">{labelOf(p.b)}</span>}
+								{p.n}
+							</a>
+						</th>
+						<td class="ptable__name">
+							{p.name}
+							{p.status === "廃番" && <span class="gone-mark">廃番</span>}
+						</td>
+						<td class="ptable__finish">{p.finish}</td>
+						{cols.map((b) => {
+							const ms = (p.match ?? []).filter((m) => m.b === b.slug);
+							return <td>{ms.length ? ms.map((m) => <Chip index={index} brand={m.b} no={m.n} why={m.why} />) : <span class="muted">—</span>}</td>;
+						})}
+					</tr>
+				))
+			}
+		</tbody>
+	</table>
+</div>

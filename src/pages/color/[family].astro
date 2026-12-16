@@ -1,0 +1,45 @@
+---
+import Base from "../../layouts/Base.astro";
+import PaintTable from "../../components/PaintTable.astro";
+import AdUnit from "../../components/AdUnit.astro";
+import { BRANDS, FAMILIES, brandOf, familyOf, indexOf, loadPaints } from "../../lib/paints";
+
+const family = familyOf(Astro.params.family ?? "");
+if (!family) return new Response(null, { status: 404 });
+
+const data = await loadPaints(Astro.url.origin);
+const index = indexOf(data.paints);
+const only = brandOf(Astro.url.searchParams.get("brand") ?? "");
+const all = data.paints.filter((p) => p.fam === family.slug && p.status !== "廃番");
+const rows = only ? all.filter((p) => p.b === only.slug) : all;
+const counts = BRANDS.map((b) => `${b.label} ${all.filter((p) => p.b === b.slug).length}色`).join("、");
+Astro.response.headers.set("Cache-Control", "public, max-age=3600");
+---
+
+<Base
+	title={`${family.label}系の模型用塗料 色番号一覧${only ? `(${only.label})` : ""}`}
+	description={`${family.label}系の模型用塗料を、Mr.カラー・水性ホビーカラー・タミヤ・ガイアカラーの番号で並べた一覧です。`}
+>
+	<header class="band intro">
+		<div class="frame">
+			<p class="eyebrow"><a href="/color">色の系統から探す</a></p>
+			<h1 class="intro__title">{family.label}系の塗料</h1>
+			<p class="intro__lead">{family.note}</p>
+			<p class="meta-line">現行品の収録数: {counts}。系統は色名から分けているので、境目の色はとなりの系統も見てください。</p>
+			<nav class="brand-tabs" aria-label="色の系統">
+				{FAMILIES.map((f) => <a href={`/color/${f.slug}${only ? `?brand=${only.slug}` : ""}`} aria-current={f.slug === family.slug ? "page" : undefined}>{f.label}</a>)}
+			</nav>
+			<nav class="brand-tabs brand-tabs--sub" aria-label="塗料で絞り込む">
+				<a href={`/color/${family.slug}`} aria-current={!only ? "page" : undefined}>すべて</a>
+				{BRANDS.map((b) => <a href={`/color/${family.slug}?brand=${b.slug}`} aria-current={only?.slug === b.slug ? "page" : undefined}>{b.label}</a>)}
+			</nav>
+		</div>
+	</header>
+	<section class="band section">
+		<div class="frame">
+			<AdUnit kind="article" class="ad-top" />
+			<h2 class="section-head__title">{only ? only.label : "4種類"}の{family.label}系 {rows.length}色</h2>
+			<PaintTable rows={rows} index={index} axis={only?.slug} />
+		</div>
+	</section>
+</Base>

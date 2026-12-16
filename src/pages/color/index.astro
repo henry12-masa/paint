@@ -1,0 +1,38 @@
+---
+import Base from "../../layouts/Base.astro";
+import { BRANDS, FAMILIES, loadPaints } from "../../lib/paints";
+
+const data = await loadPaints(Astro.url.origin);
+const live = data.paints.filter((p) => p.status !== "廃番");
+const count = (slug: string) => live.filter((p) => p.fam === slug).length;
+Astro.response.headers.set("Cache-Control", "public, max-age=3600");
+---
+
+<Base title="色の系統から模型用塗料を探す" description="白・グレー・赤・緑・メタリックなど、色の系統ごとにMr.カラー・水性ホビーカラー・タミヤ・ガイアカラーの塗料を一覧できます。">
+	<header class="band intro">
+		<div class="frame">
+			<p class="eyebrow">Find by color</p>
+			<h1 class="intro__title">色の系統から探す</h1>
+			<p class="intro__lead">対応表に載っていない色は、同じ系統の塗料を並べて選んでください。{BRANDS.map((b) => b.label).join("・")}の現行品をまとめています。</p>
+		</div>
+	</header>
+
+	<section class="band section">
+		<div class="frame">
+			<ul class="family-grid">
+				{
+					FAMILIES.filter((f) => count(f.slug) > 0).map((f) => (
+						<li>
+							<a href={`/color/${f.slug}`} class="family">
+								<span class="family__sw" style={`background:${f.dot}`} aria-hidden="true" />
+								<span class="family__name">{f.label}</span>
+								<span class="family__count">{count(f.slug)}色</span>
+							</a>
+						</li>
+					))
+				}
+			</ul>
+			<p class="note">系統は色名から機械的に分けています。たとえば「ダークイエロー」は黄の系統に入りますが、実際は黄土色に近い色です。</p>
+		</div>
+	</section>
+</Base>

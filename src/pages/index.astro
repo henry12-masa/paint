@@ -1,0 +1,212 @@
+---
+import { getEmDashCollection, getSiteSettings, getTermsForEntries } from "emdash";
+import Base from "../layouts/Base.astro";
+import PostCard from "../components/PostCard.astro";
+import { BRANDS, FAMILIES, loadPaints } from "../lib/paints";
+import { resolveBlogSiteIdentity } from "../utils/site-identity";
+
+const [{ entries: posts, cacheHint }, settings, data] = await Promise.all([
+	getEmDashCollection("posts", { orderBy: { published_at: "desc" }, limit: 6 }),
+	getSiteSettings(),
+	loadPaints(Astro.url.origin),
+]);
+if (Astro.cache?.enabled) Astro.cache.set(cacheHint);
+const { siteTitle, siteTagline } = resolveBlogSiteIdentity(settings);
+
+const tagsByEntry = await getTermsForEntries("posts", posts.map((p) => p.data.id), "tag");
+const total = data.paints.length;
+const fams = FAMILIES.filter((f) => data.paints.some((p) => p.fam === f.slug && p.status !== "廃番"));
+---
+
+<Base title={`模型用塗料の色番号対応表 — ${siteTitle}`} description={siteTagline}>
+	<div class="paint-strip" aria-hidden="true">
+		{fams.map((f) => <span style={`background:${f.dot}`} />)}
+	</div>
+	<header class="band intro">
+		<div class="frame">
+			<p class="eyebrow">{BRANDS.map((b) => b.label).join(" / ")}</p>
+			<h1 class="intro__title">模型用塗料の色番号対応表</h1>
+			<p class="intro__lead">説明書の指定色が手元の塗料と違っても、番号を入れれば代わりの候補がわかります。{total.toLocaleString()}色を収録し、対応には「公式」「同じ規格色」「同じ名前」の根拠を付けています。</p>
+			<form class="finder" data-finder role="search">
+				<div class="finder__row">
+					<input type="search" placeholder="番号か色名(例: C33、XF-1、RLM74)" aria-label="色番号か色名" autocomplete="off" data-finder-input />
+					<button type="submit" class="btn">調べる</button>
+				</div>
+				<p class="finder__hint">数字だけを入れると、各社の同じ数字の番号をまとめて表示します。</p>
+				<div class="finder-out" data-finder-out aria-live="polite"></div>
+			</form>
+		</div>
+	</header>
+
+	<section class="band section" aria-labelledby="tools-heading">
+		<div class="frame">
+			<h2 id="tools-heading" class="section-head__title">作業に合わせて使う</h2>
+			<div class="tool-grid" style="margin-top:.75rem">
+				<a href="/convert" class="tool">
+					<span class="tool__title">説明書の番号をまとめて変換</span>
+					<span class="tool__lead">塗装指示の番号を貼り付けるだけ。結果はコピーして買い物メモにできます。</span>
+				</a>
+				<a href="/standard" class="tool">
+					<span class="tool__title">規格色から引く</span>
+					<span class="tool__lead">RLMやFSの番号から、各社の塗料を探します。飛行機・戦車の塗装図向け。</span>
+				</a>
+				<a href="/color" class="tool">
+					<span class="tool__title">色の系統から探す</span>
+					<span class="tool__lead">対応表にない色は、同じ系統の塗料を並べて選べます。</span>
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="band section" aria-labelledby="use-heading">
+		<div class="frame">
+			<div class="section-head">
+				<h2 id="use-heading" class="section-head__title">塗りたいものから探す</h2>
+				<a href="/category/use" class="arrow-link">目的別ガイド →</a>
+			</div>
+			<div class="tool-grid">
+				<a href="/posts/thinner-guide" class="tool">
+					<span class="tool__title">うすめ液と筆の洗い方</span>
+					<span class="tool__lead">塗料ごとに使ううすめ液と、筆を洗うときに使うもの。</span>
+				</a>
+				<a href="/posts/primer-guide" class="tool">
+					<span class="tool__title">レジン・金属・3Dプリント品の下地</span>
+					<span class="tool__lead">プラスチック以外を塗るときのサーフェイサーとプライマー。</span>
+				</a>
+				<a href="/posts/airbrush-guide" class="tool">
+					<span class="tool__title">エアブラシとコンプレッサー</span>
+					<span class="tool__lead">はじめての1台を、メーカー公式の仕様で比べる。</span>
+				</a>
+				<a href="/posts/standard-number-lookup" class="tool">
+					<span class="tool__title">仕事で渡された色番号から</span>
+					<span class="tool__lead">RAL・FS・BSの番号の色を、小びんの塗料で試す。</span>
+				</a>
+			</div>
+		</div>
+	</section>
+
+	<section class="band section" aria-labelledby="chart-heading">
+		<div class="frame">
+			<h2 id="chart-heading" class="section-head__title">塗料別の対応表</h2>
+			<div class="tool-grid" style="margin-top:.75rem">
+				{
+					BRANDS.map((b) => (
+						<a href={`/paint/${b.slug}`} class="tool">
+							<span class="tool__title">{b.label}</span>
+							<span class="tool__count">{data.counts[b.slug]}色</span>
+							<span class="tool__lead">{b.lead}</span>
+						</a>
+					))
+				}
+			</div>
+		</div>
+	</section>
+
+	<section class="band section" aria-labelledby="family-heading">
+		<div class="frame">
+			<h2 id="family-heading" class="section-head__title">色の系統から見る</h2>
+			<ul class="family-grid">
+				{
+					fams.map((f) => (
+						<li>
+							<a href={`/color/${f.slug}`} class="family">
+								<span class="family__sw" style={`background:${f.dot}`} aria-hidden="true" />
+								<span class="family__name">{f.label}</span>
+							</a>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+
+	{
+		posts.length > 0 && (
+			<section class="band section" aria-labelledby="latest-heading">
+				<div class="frame">
+					<div class="section-head">
+						<h2 id="latest-heading" class="section-head__title">塗料を置き換えるときの読みもの</h2>
+						<a href="/posts" class="arrow-link">すべて見る →</a>
+					</div>
+					<div class="post-grid">
+						{posts.map((p) => <PostCard post={p} tags={tagsByEntry.get(p.data.id) ?? []} variant="card" headingLevel={3} />)}
+					</div>
+				</div>
+			</section>
+		)
+	}
+</Base>
+
+<style>
+	.post-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+		gap: 1.25rem;
+	}
+	.section-head {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 1rem;
+		margin-bottom: 1rem;
+	}
+</style>
+
+<script>
+	type Match = { b: string; n: string; why: string };
+	type Paint = { b: string; n: string; name: string; finish: string; stds?: string[]; match?: Match[] };
+	const LABEL: Record<string, string> = { mrcolor: "Mr.カラー", hobby: "水性ホビーカラー", tamiya: "タミヤ", gaia: "ガイアカラー" };
+	const SHORT: Record<string, string> = { official: "", standard: "規格色", name: "名前" };
+	const form = document.querySelector<HTMLFormElement>("[data-finder]")!;
+	const input = document.querySelector<HTMLInputElement>("[data-finder-input]")!;
+	const out = document.querySelector<HTMLElement>("[data-finder-out]")!;
+	let data: Promise<{ paints: Paint[] }> | null = null;
+	const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+	const url = (b: string, n: string) => `/paint/${b}/${encodeURIComponent(n)}`;
+	const digitsOf = (n: string) => n.replace(/^[A-Z]+-?/, "").replace(/^0+(?=\d)/, "");
+
+	async function search() {
+		const raw = input.value.normalize("NFKC").trim().toUpperCase().replace(/\s/g, "");
+		if (!raw) {
+			out.innerHTML = "";
+			return;
+		}
+		data ??= fetch("/data/paints.json").then((r) => r.json());
+		const { paints } = await data;
+		const map = new Map(paints.map((p) => [`${p.b}:${p.n}`, p]));
+		const tam = raw.replace(/^(LP|XF|X|TS|AS)-?(\d+)$/, "$1-$2");
+		const num = /^\d+$/.test(raw) ? raw.replace(/^0+(?=\d)/, "") : null;
+		let hits = paints.filter((p) => p.n === raw || p.n === tam || (num !== null && digitsOf(p.n) === num && /^(C|H|\d)/.test(p.n)) || (p.stds ?? []).includes(raw));
+		if (!hits.length && raw.length >= 2) hits = paints.filter((p) => p.name.toUpperCase().includes(raw)).slice(0, 12);
+		if (!hits.length) {
+			out.innerHTML = `<p class="finder-empty">「${esc(raw)}」は見つかりませんでした。番号の頭の文字(C・H・XFなど)や、色名の書き方を変えて試してください。</p>`;
+			return;
+		}
+		out.innerHTML = hits
+			.map((p) => {
+				const rows = Object.keys(LABEL)
+					.filter((b) => b !== p.b)
+					.map((b) => {
+						const ms = (p.match ?? []).filter((m) => m.b === b);
+						const best = ms.length ? ms.filter((m) => m.why === ms[0].why) : [];
+						return `<span><span class="hit__label">${LABEL[b]}</span>${
+							best.length
+								? best.map((m) => `<a class="chip" href="${url(m.b, m.n)}"><span class="chip__no">${esc(m.n)}</span><span class="chip__name">${esc(map.get(`${m.b}:${m.n}`)?.name ?? "")}</span>${SHORT[m.why] ? `<span class="why-mark">${SHORT[m.why]}</span>` : ""}</a>`).join("")
+								: '<span class="muted">—</span>'
+						}</span>`;
+					})
+					.join("");
+				return `<div class="hit"><a class="hit__title" href="${url(p.b, p.n)}">${LABEL[p.b]} ${esc(p.n)} <small>${esc(p.name)}(${esc(p.finish)})</small></a><div class="hit__rows">${rows}</div></div>`;
+			})
+			.join("");
+	}
+	form.addEventListener("submit", (e) => {
+		e.preventDefault();
+		search();
+	});
+	let timer: ReturnType<typeof setTimeout>;
+	input.addEventListener("input", () => {
+		clearTimeout(timer);
+		timer = setTimeout(search, 200);
+	});
+</script>

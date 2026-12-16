@@ -1,0 +1,21 @@
+node_modules
+dist
+.astro
+.emdash/migrations.json
+uploads
+data.db
+data.db-*
+
+# Environment
+.env
+.env.*
+!.env.example
+.wrangler
+.dev.vars
+.dev.vars.*
+
+# ローカル設定と社内向けの資料(公開しない)
+.claude/
+.vscode/
+営業/
+docs/

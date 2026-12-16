@@ -1,0 +1,28 @@
+# 塗り継ぐ
+
+> 模型用塗料の色番号対応表。Mr.カラー・水性ホビーカラー・タミヤ・ガイアカラーの代わりになる番号を、公式の色名・規格色・名前の一致という3段階の根拠つきで調べられます。
+
+- 公開URL: https://paint.napoblog.com/
+- 運営: [ナポブログ](https://napoblog.com/)
+
+## 主なページ
+
+- [トップ](https://paint.napoblog.com/)
+- [対応表(Mr.カラー)](https://paint.napoblog.com/paint/mrcolor)
+- [まとめて変換](https://paint.napoblog.com/convert)
+- [規格色(FS・RLMなど)](https://paint.napoblog.com/standard)
+- [色から探す](https://paint.napoblog.com/color)
+- [読みもの](https://paint.napoblog.com/posts)
+- [検索](https://paint.napoblog.com/search)
+- [このサイトについて](https://paint.napoblog.com/pages/about)
+- [誤りを報告する](https://paint.napoblog.com/report)
+
+## 機械可読データ
+
+- [サイトマップ](https://paint.napoblog.com/sitemap.xml)
+- [塗料ページのサイトマップ](https://paint.napoblog.com/sitemap-catalog.xml)
+- [RSSフィード](https://paint.napoblog.com/rss.xml)
+
+最終更新: 2026-12-15
+
+<!-- aio-generated -->

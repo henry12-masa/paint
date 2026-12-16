@@ -1,0 +1,111 @@
+---
+import Base from "../../../layouts/Base.astro";
+import PaintTable from "../../../components/PaintTable.astro";
+import AdUnit from "../../../components/AdUnit.astro";
+import { BRANDS, FAMILIES, brandOf, indexOf, loadPaints } from "../../../lib/paints";
+
+const brand = brandOf(Astro.params.brand ?? "");
+if (!brand) return new Response(null, { status: 404 });
+
+const data = await loadPaints(Astro.url.origin);
+const rows = data.paints.filter((p) => p.b === brand.slug);
+const index = indexOf(data.paints);
+const others = BRANDS.filter((b) => b.slug !== brand.slug).map((b) => b.label).join("・");
+const lines = brand.slug === "tamiya" ? [...new Set(rows.map((p) => p.line).filter(Boolean))] : [];
+const fams = FAMILIES.filter((f) => rows.some((p) => p.fam === f.slug));
+const linked = rows.filter((p) => p.match?.some((m) => m.b !== brand.slug)).length;
+Astro.response.headers.set("Cache-Control", "public, max-age=3600");
+---
+
+<Base
+	title={`${brand.label}の色番号と代用色の一覧(全${rows.length}色)`}
+	description={`${brand.full}の全${rows.length}色について、${others}の対応番号を根拠つきで並べた一覧です。`}
+>
+	<header class="band intro">
+		<div class="frame">
+			<p class="eyebrow">Paint chart</p>
+			<h1 class="intro__title">{brand.label}の対応表</h1>
+			<p class="intro__lead">
+				{brand.full}の{rows.length}色です。このうち{linked}色に、{others}の対応する番号があります。印のない番号は公式の対応、「規格色」は同じ規格色、「名前」は同じ名前の基本色です。
+			</p>
+			<nav class="brand-tabs" aria-label="軸にする塗料">
+				{BRANDS.map((b) => <a href={`/paint/${b.slug}`} aria-current={b.slug === brand.slug ? "page" : undefined}>{b.label}</a>)}
+			</nav>
+		</div>
+	</header>
+
+	<section class="band section">
+		<div class="frame">
+			<details class="brand-about">
+				<summary>{brand.label}の番号の読み方</summary>
+				{brand.about.map((t) => <p>{t}</p>)}
+				<p>出典(いずれもメーカー公式):</p>
+			<ul class="src-list">
+				{data.sources[brand.slug].map((s) => <li><a href={s.url} rel="nofollow noopener" target="_blank">{s.title}</a></li>)}
+			</ul>
+			</details>
+			<AdUnit kind="article" class="ad-top" />
+			<div class="table-tools">
+				<label>
+					<span>番号・色名で絞り込む</span>
+					<input type="search" autocomplete="off" placeholder="例: 33 / ブラック" data-filter-q />
+				</label>
+				{
+					lines.length > 0 && (
+						<label>
+							<span>種類</span>
+							<select data-filter-line>
+								<option value="">すべて</option>
+								{lines.map((l) => <option value={l}>{l}</option>)}
+							</select>
+						</label>
+					)
+				}
+				<label>
+					<span>色の系統</span>
+					<select data-filter-fam>
+						<option value="">すべて</option>
+						{fams.map((f) => <option value={f.slug}>{f.label}</option>)}
+					</select>
+				</label>
+				<label class="check">
+					<input type="checkbox" data-filter-linked />
+					<span>対応がある色だけ</span>
+				</label>
+				<p class="table-tools__count"><span data-count>{rows.length}</span>色</p>
+				<button type="button" class="btn btn--ghost btn--sm" data-print>印刷する</button>
+			</div>
+			<PaintTable rows={rows} index={index} axis={brand.slug} />
+			<p class="note" data-empty hidden>条件に合う色がありません。</p>
+		</div>
+	</section>
+</Base>
+
+<script>
+	const q = document.querySelector<HTMLInputElement>("[data-filter-q]");
+	const line = document.querySelector<HTMLSelectElement>("[data-filter-line]");
+	const fam = document.querySelector<HTMLSelectElement>("[data-filter-fam]");
+	const linked = document.querySelector<HTMLInputElement>("[data-filter-linked]");
+	const count = document.querySelector("[data-count]");
+	const rows = [...document.querySelectorAll<HTMLTableRowElement>("[data-ptable] tbody tr")];
+	const apply = () => {
+		const v = (q?.value ?? "").normalize("NFKC").trim().toLowerCase().replace(/\s/g, "");
+		const digits = /^\d+$/.test(v) ? v.replace(/^0+(?=\d)/, "") : null;
+		let shown = 0;
+		for (const r of rows) {
+			const no = r.dataset.no ?? "";
+			const hitQ = !v || no.startsWith(v) || (digits !== null && no.replace(/^[a-z]+-?0*/, "") === digits) || (r.dataset.name ?? "").includes(v);
+			const ok = hitQ && (!line?.value || r.dataset.line === line.value) && (!fam?.value || r.dataset.fam === fam.value) && (!linked?.checked || !!r.querySelector(".chip"));
+			r.hidden = !ok;
+			if (ok) shown++;
+		}
+		if (count) count.textContent = String(shown);
+		const empty = document.querySelector<HTMLElement>("[data-empty]");
+		if (empty) empty.hidden = shown > 0;
+	};
+	q?.addEventListener("input", apply);
+	line?.addEventListener("change", apply);
+	fam?.addEventListener("change", apply);
+	linked?.addEventListener("change", apply);
+	document.querySelector("[data-print]")?.addEventListener("click", () => window.print());
+</script>

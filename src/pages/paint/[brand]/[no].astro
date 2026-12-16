@@ -1,0 +1,147 @@
+---
+import Base from "../../../layouts/Base.astro";
+import Chip from "../../../components/Chip.astro";
+import AdUnit from "../../../components/AdUnit.astro";
+import AmazonBox from "../../../components/AmazonBox.astro";
+import { amazonForPaint } from "../../../lib/amazon";
+import { BRANDS, WHY, brandOf, familyOf, indexOf, labelOf, loadPaints, normalizeNo, paintUrl, type Why } from "../../../lib/paints";
+
+const brand = brandOf(Astro.params.brand ?? "");
+if (!brand) return new Response(null, { status: 404 });
+
+const data = await loadPaints(Astro.url.origin);
+const index = indexOf(data.paints);
+const raw = decodeURIComponent(Astro.params.no ?? "");
+const no = normalizeNo(raw, brand.slug);
+const p = index.get(`${brand.slug}:${no}`);
+if (!p) return new Response(null, { status: 404 });
+if (no !== raw) return Astro.redirect(paintUrl(brand.slug, no), 301);
+
+const family = familyOf(p.fam);
+const amazon = amazonForPaint(p, index);
+const matches = p.match ?? [];
+const order: Why[] = ["official", "standard", "name"];
+const rows = BRANDS.map((b) => ({
+	b,
+	label: b.slug === brand.slug ? `同じ${b.label}の別の塗料` : b.label,
+	byWhy: order.map((w) => ({ w, list: matches.filter((m) => m.b === b.slug && m.why === w) })).filter((g) => g.list.length),
+})).filter((r) => r.b.slug !== brand.slug || r.byWhy.length);
+
+const otherBrands = rows.filter((r) => r.b.slug !== brand.slug);
+const found = otherBrands.filter((r) => r.byWhy.length);
+const headline = found.length
+	? found.map((r) => `${r.b.label} ${r.byWhy[0].list.map((m) => m.n).join("・")}`).join(" / ")
+	: "根拠のある他社の対応は見つかっていません";
+const summary = (() => {
+	const parts = found.map((r) => {
+		const g = r.byWhy[0];
+		return `${r.b.label}は${g.list.map((m) => `${m.n}(${index.get(`${m.b}:${m.n}`)?.name ?? ""})`).join("か")}が${WHY[g.w].label}です`;
+	});
+	return parts.length ? `${parts.join("。")}。` : "公式の対応、同じ規格色、同じ名前の基本色のどれも見つかりませんでした。同じ系統の色から探してください。";
+})();
+
+const list = data.paints.filter((x) => x.b === brand.slug);
+const pos = list.findIndex((x) => x.n === p.n);
+const prev = list[pos - 1];
+const next = list[pos + 1];
+const sameFam = list.filter((x) => x.fam === p.fam && x.n !== p.n && x.status !== "廃番").slice(0, 30);
+const kind = [p.line && brand.slug === "tamiya" ? `${p.line}(${p.types.join("・")})` : p.types.join("・"), p.series].filter(Boolean).join(" / ");
+Astro.response.headers.set("Cache-Control", "public, max-age=3600");
+---
+
+<Base
+	title={`${brand.label} ${p.n} ${p.name}の代用色・対応番号`}
+	description={`${brand.full} ${p.n}「${p.name}」(${p.finish})の他社の対応番号:${headline}。公式の対応・同じ規格色・同じ名前の基本色に分けて載せています。`}
+>
+	<header class="band intro paint-head">
+		<div class="frame paint-head__grid">
+			<div class="bottle" aria-hidden="true">
+				<span class="bottle__cap" />
+				<span class="bottle__body" style={`--dot:${family?.dot}`}>
+					<span class="bottle__brand">{brand.label}</span>
+					<span class="bottle__no">{p.n}</span>
+				</span>
+			</div>
+			<div>
+				<p class="eyebrow"><a href={`/paint/${brand.slug}`}>{brand.label}の対応表</a> / <a href={`/color/${p.fam}`}>{family?.label}</a></p>
+				<h1 class="intro__title">{brand.label} <span class="nowrap">{p.n}</span> {p.name}</h1>
+				<p class="intro__lead">{headline}</p>
+				<dl class="spec">
+					<div><dt>つや</dt><dd>{p.finish}</dd></div>
+					<div><dt>種類</dt><dd>{kind}</dd></div>
+					{p.stds && <div><dt>規格色</dt><dd>{p.stds.map((s) => <a href={`/standard#${s}`}>{s}</a>)}</dd></div>}
+					<div><dt>状態</dt><dd>{p.status === "廃番" ? "廃番" : p.status === "現行" ? "現行品" : "確認中"}</dd></div>
+					{p.src && <div><dt>出典</dt><dd><a href={p.src} rel="nofollow noopener" target="_blank">{new URL(p.src).hostname}</a></dd></div>}
+				</dl>
+			</div>
+		</div>
+	</header>
+
+	<section class="band section">
+		<div class="frame">
+			<h2 class="section-head__title">ほかの塗料の番号</h2>
+			<p class="paint-summary">{summary}</p>
+			<div class="table-wrap">
+				<table class="match-table">
+					<thead>
+						<tr><th scope="col">塗料</th><th scope="col">対応する番号</th></tr>
+					</thead>
+					<tbody>
+						{
+							rows.map((r) => (
+								<tr>
+									<th scope="row"><a href={`/paint/${r.b.slug}`}>{r.label}</a></th>
+									<td>
+										{r.byWhy.length ? (
+											r.byWhy.map((g) => (
+												<div class="why-group">
+													<span class={`why-label why-label--${g.w}`}>{WHY[g.w].label}</span>
+													{g.list.map((m) => <Chip index={index} brand={m.b} no={m.n} named />)}
+													{g.list[0].note && g.w !== "name" && <span class="why-note">{g.list[0].note}</span>}
+												</div>
+											))
+										) : (
+											<span class="muted">根拠のある対応なし — <a href={`/color/${p.fam}?brand=${r.b.slug}`}>{r.b.label}の{family?.label}系から探す</a></span>
+										)}
+									</td>
+								</tr>
+							))
+						}
+					</tbody>
+				</table>
+			</div>
+			<ul class="why-legend">
+				{order.map((w) => <li><span class={`why-label why-label--${w}`}>{WHY[w].label}</span>{WHY[w].note}</li>)}
+			</ul>
+			<p class="note">
+				どの対応も「同じ色になる」ことを保証するものではありません。塗料は下地、薄め具合、重ねる回数でも見え方が変わります。大事なパーツに使う前に、ランナーやプラ板で試し塗りしてください。誤りに気づいたら<a href={`/report?paint=${encodeURIComponent(`${brand.label} ${p.n}`)}`}>報告フォーム</a>からお知らせください。
+			</p>
+			<AmazonBox title={`${brand.label} ${p.n}をAmazonで探す`} primary={amazon.primary} links={amazon.links} discontinued={p.status === "廃番"} />
+			<AdUnit kind="article" />
+		</div>
+	</section>
+
+	{
+		sameFam.length > 0 && (
+			<section class="band section">
+				<div class="frame">
+					<h2 class="section-head__title">同じ{brand.label}の{family?.label}系</h2>
+					<div class="chip-row">
+						{sameFam.map((x) => <Chip index={index} brand={x.b} no={x.n} named />)}
+					</div>
+					<p class="note">色名から系統を分けた一覧です。色の近さの順ではありません。</p>
+				</div>
+			</section>
+		)
+	}
+
+	<section class="band section">
+		<div class="frame">
+			<nav class="paint-pager" aria-label="前後の番号">
+				{prev ? <a href={paintUrl(prev.b, prev.n)}>← {brand.label} {prev.n}</a> : <span />}
+				<a href="/convert">説明書の番号をまとめて変換</a>
+				{next ? <a href={paintUrl(next.b, next.n)}>{brand.label} {next.n} →</a> : <span />}
+			</nav>
+		</div>
+	</section>
+</Base>

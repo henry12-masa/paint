@@ -1,0 +1,45 @@
+---
+import Base from "../layouts/Base.astro";
+import { deleteReport, listReports } from "../lib/reports";
+
+// 届いた報告の一覧。ログインしている人にだけ見せる
+if (!Astro.locals.user) return new Response(null, { status: 404 });
+
+if (Astro.request.method === "POST") {
+	if (Astro.request.headers.get("origin") !== Astro.url.origin) return new Response(null, { status: 403 });
+	const fd = await Astro.request.formData();
+	const id = Number(fd.get("id"));
+	if (Number.isInteger(id)) await deleteReport(id);
+	return Astro.redirect("/reports", 303);
+}
+const reports = await listReports();
+Astro.response.headers.set("Cache-Control", "no-store");
+---
+
+<Base title="届いた報告" robots="noindex">
+	<header class="band intro">
+		<div class="frame">
+			<h1 class="intro__title">届いた報告</h1>
+			<p class="intro__lead">{reports.length}件あります。対応が終わったものは消してください。消すと元に戻せません。</p>
+		</div>
+	</header>
+	<section class="band section">
+		<div class="frame">
+			{reports.length === 0 && <p class="paint-summary">まだ報告はありません。</p>}
+			<ul class="report-list">
+				{
+					reports.map((r) => (
+						<li>
+							<p class="meta-line">{r.created_at}(UTC){r.thread && ` / ${r.thread}`}</p>
+							<p class="report-list__body">{r.body}</p>
+							<form method="post">
+								<input type="hidden" name="id" value={r.id} />
+								<button type="submit" class="btn btn--ghost btn--sm">消す</button>
+							</form>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+</Base>

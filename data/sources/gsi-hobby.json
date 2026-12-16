@@ -1,0 +1,3743 @@
+{
+  "fetched": "2026-11-24",
+  "sources": [
+    "https://www.mr-hobby.com/ja/dl/catalog?category=color_chart",
+    "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf",
+    "https://www.mr-hobby.com/ja/products/detail/35"
+  ],
+  "note": "出典はGSIクレオス公式「Mr.HOBBY 2026年版 カラーチャート」(PDF)。near は色見本内に印刷された公式の近似色番号（Mr.カラー側の H=水性ホビーカラー / N=アクリジョン、水性ホビーカラー側の C=Mr.カラー / N=アクリジョン）。finish_raw はカタログ表記の原文。3/4つや消し・添加剤などは finish を「その他」にした。usage はカタログの用途表記。status はカタログ掲載品を「現行」とした。",
+  "items": [
+    {
+      "no": "H1",
+      "name": "ホワイト（白）",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C1"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N1"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H2",
+      "name": "ブラック（黒）",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C2"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N2"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H3",
+      "name": "レッド（赤）",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C3"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N3"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H4",
+      "name": "イエロー（黄）",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C4"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N4"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H5",
+      "name": "ブルー（青）",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C5"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N5"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H6",
+      "name": "グリーン（緑）",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C6"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N6"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H7",
+      "name": "ブラウン（茶）",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C7"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N7"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H8",
+      "name": "シルバー（銀）",
+      "series": "水性ホビーカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C8"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N8"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H9",
+      "name": "ゴールド（金）",
+      "series": "水性ホビーカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C9"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N9"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H10",
+      "name": "カッパー（銅）",
+      "series": "水性ホビーカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C10"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N10"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H11",
+      "name": "つや消しホワイト",
+      "series": "水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C62"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N11"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H12",
+      "name": "つや消しブラック",
+      "series": "水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C33"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N12"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H13",
+      "name": "つや消しレッド",
+      "series": "水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "acrysion",
+          "no": "N13"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H14",
+      "name": "オレンジ（橙）",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C59"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N14"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H15",
+      "name": "インディブルー",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C65"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N15"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H16",
+      "name": "イエローグリーン（黄緑）",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C64"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N16"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H17",
+      "name": "ココアブラウン（艦底色）",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C29"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N17"
+        }
+      ],
+      "usage": "軍艦船底色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H18",
+      "name": "黒鉄色",
+      "series": "水性ホビーカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C28"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N18"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H19",
+      "name": "ピンク（桃）",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C63"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N19"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H20",
+      "name": "つや消しクリアー",
+      "series": "水性ホビーカラー",
+      "finish": "クリアー",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C182"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N20"
+        }
+      ],
+      "usage": "基本色･エアブラシコート用",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H21",
+      "name": "グランプリホワイト",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C69"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N21"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H22",
+      "name": "グレー（ねずみ色）",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H23",
+      "name": "シャインレッド（朱色）",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C79"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N23"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H24",
+      "name": "オレンジイエロー（黄橙色）",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C58"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N24"
+        }
+      ],
+      "usage": "基本色･日本機識別マーク",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H25",
+      "name": "スカイブルー",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C34"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N25"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H26",
+      "name": "デイトナグリーン",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C66"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N26"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H27",
+      "name": "ライトブラウン（タン）",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C44"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N27"
+        }
+      ],
+      "usage": "帆船･軍艦甲板色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H28",
+      "name": "メタルブラック",
+      "series": "水性ホビーカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C78"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N28"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H29",
+      "name": "サーモンピンク",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H30",
+      "name": "クリアー（透明）",
+      "series": "水性ホビーカラー",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C46"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N30"
+        }
+      ],
+      "usage": "基本色･エアブラシコート用",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H31",
+      "name": "ホワイトグリーン",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H32",
+      "name": "ダークグレー（フィールドグレー1）",
+      "series": "水性ホビーカラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": "フィールドグレー1",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C40"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N32"
+        }
+      ],
+      "usage": "ドイツ陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H33",
+      "name": "あずき色（赤２号）",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C81"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N33"
+        }
+      ],
+      "usage": "基本色･電車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H34",
+      "name": "クリームイエロー",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "acrysion",
+          "no": "N34"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H35",
+      "name": "コバルトブルー",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C80"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N35"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H36",
+      "name": "ダークグリーン",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H37",
+      "name": "ウッドブラウン",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C43"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N37"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H38",
+      "name": "赤鉄色",
+      "series": "水性ホビーカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "acrysion",
+          "no": "N38"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H39",
+      "name": "パープル（紫）",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C67"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N39"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H40",
+      "name": "フラットベース（つや消し剤）",
+      "series": "水性ホビーカラー",
+      "finish": "その他",
+      "finish_raw": null,
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C30"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N40"
+        }
+      ],
+      "usage": "つや消し用添加剤",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H41",
+      "name": "ペールグリーン",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H42",
+      "name": "ブルーグレー",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H43",
+      "name": "ワインレッド（マルーン）",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C100"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N43"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H44",
+      "name": "薄茶色",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C51"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N44"
+        }
+      ],
+      "usage": "基本色･フィギュア",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H45",
+      "name": "みず色",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "acrysion",
+          "no": "N45"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H46",
+      "name": "エメラルドグリーン",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "acrysion",
+          "no": "N46"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H47",
+      "name": "レッドブラウン",
+      "series": "水性ホビーカラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C41"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N47"
+        }
+      ],
+      "usage": "ドイツ陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H48",
+      "name": "オリーブグレー（フィールドグレー２）",
+      "series": "水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": "フィールドグレー2",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C52"
+        }
+      ],
+      "usage": "ドイツ陸軍軍服色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H49",
+      "name": "すみれ色",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "acrysion",
+          "no": "N49"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H50",
+      "name": "よもぎ色",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "acrysion",
+          "no": "N50"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H51",
+      "name": "ガルグレー",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C11"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N51"
+        }
+      ],
+      "usage": "現用米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H52",
+      "name": "オリーブドラブ（1）",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C12"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N52"
+        }
+      ],
+      "usage": "米陸･空軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H53",
+      "name": "ニュートラルグレー",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C13"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N22"
+        }
+      ],
+      "usage": "米陸･空軍機下面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H54",
+      "name": "ネイビーブルー",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C14"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N54"
+        }
+      ],
+      "usage": "米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H55",
+      "name": "ミッドナイトブルー",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C71"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N55"
+        }
+      ],
+      "usage": "米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H56",
+      "name": "ミディアムブルー",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C72"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N56"
+        }
+      ],
+      "usage": "米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H57",
+      "name": "エアクラフトグレー",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C73"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N57"
+        }
+      ],
+      "usage": "現用米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H58",
+      "name": "機体内部色",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C27"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N58"
+        }
+      ],
+      "usage": "米陸･海軍機機内色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H59",
+      "name": "濃緑色（暗緑色）（1）",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C15"
+        }
+      ],
+      "usage": "中島系 日本海軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H60",
+      "name": "濃緑色（暗緑色）（2）",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C16"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N60"
+        }
+      ],
+      "usage": "日本陸軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H61",
+      "name": "明灰白色（1）",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C35"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N61"
+        }
+      ],
+      "usage": "三菱系 日本海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H62",
+      "name": "明灰白色（2）",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本陸･海軍機全面･下面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H63",
+      "name": "青竹色",
+      "series": "水性ホビーカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C57"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N63"
+        }
+      ],
+      "usage": "日本陸･海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H64",
+      "name": "RLM71 ダークグリーン",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM71",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C17"
+        }
+      ],
+      "usage": "ドイツ空軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H65",
+      "name": "RLM70 ブラックグリーン",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM70",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C18"
+        }
+      ],
+      "usage": "ドイツ空軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H66",
+      "name": "RLM79 サンディブラウン",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM79",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C119"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N66"
+        }
+      ],
+      "usage": "ドイツ空軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H67",
+      "name": "RLM65 ライトブルー",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM65",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C115"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N67"
+        }
+      ],
+      "usage": "ドイツ空軍機下面色1936～",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H68",
+      "name": "RLM74 グレーグリーン",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM74",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C36"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N68"
+        }
+      ],
+      "usage": "ドイツ空軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H69",
+      "name": "RLM75 グレーバイオレット",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM75",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C37"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N69"
+        }
+      ],
+      "usage": "ドイツ空軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H70",
+      "name": "RLM02 グレー",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM02",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C60"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N70"
+        }
+      ],
+      "usage": "ドイツ空軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H71",
+      "name": "ミドルストーン",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C21"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N71"
+        }
+      ],
+      "usage": "英空軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H72",
+      "name": "ダークアース",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C22"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N72"
+        }
+      ],
+      "usage": "英空軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H73",
+      "name": "ダークグリーン（2）",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C23"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N73"
+        }
+      ],
+      "usage": "英空･海軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H74",
+      "name": "スカイ（ダックエッググリーン）",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C26"
+        }
+      ],
+      "usage": "英空･海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H75",
+      "name": "ダークシーグレー",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C25"
+        }
+      ],
+      "usage": "英空軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H76",
+      "name": "焼鉄色",
+      "series": "水性ホビーカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C61"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N76"
+        }
+      ],
+      "usage": "基本色･排気管",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H77",
+      "name": "タイヤブラック",
+      "series": "水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C137"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N77"
+        }
+      ],
+      "usage": "基本色･タイヤ",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H78",
+      "name": "オリーブドラブ（2）",
+      "series": "水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C38"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N78"
+        }
+      ],
+      "usage": "米陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H79",
+      "name": "サンディイエロー（ダークイエロー）",
+      "series": "水性ホビーカラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C39"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N79"
+        }
+      ],
+      "usage": "ドイツ陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H80",
+      "name": "カーキグリーン",
+      "series": "水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C54"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N80"
+        }
+      ],
+      "usage": "米陸軍軍服色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H81",
+      "name": "カーキ",
+      "series": "水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C55"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N81"
+        }
+      ],
+      "usage": "日本･英陸軍軍服色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H82",
+      "name": "軍艦色（1）",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C31"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N82"
+        }
+      ],
+      "usage": "米海軍軍艦色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H83",
+      "name": "軍艦色（2）",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C32"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N83"
+        }
+      ],
+      "usage": "日本海軍横須賀工廠色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H84",
+      "name": "マホガニー",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C42"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N84"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H85",
+      "name": "セールカラー",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C45"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N85"
+        }
+      ],
+      "usage": "帆船色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H86",
+      "name": "モンザレッド",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C68"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N86"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H87",
+      "name": "メタリックレッド",
+      "series": "水性ホビーカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C75"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N87"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H88",
+      "name": "メタリックブルー",
+      "series": "水性ホビーカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C76"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N88"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H89",
+      "name": "メタリックグリーン",
+      "series": "水性ホビーカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C77"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N89"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H90",
+      "name": "クリアーレッド",
+      "series": "水性ホビーカラー",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C47"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N90"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H91",
+      "name": "クリアーイエロー",
+      "series": "水性ホビーカラー",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C48"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N91"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H92",
+      "name": "クリアーオレンジ",
+      "series": "水性ホビーカラー",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C49"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N92"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H93",
+      "name": "クリアーブルー",
+      "series": "水性ホビーカラー",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C50"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N93"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H94",
+      "name": "クリアーグリーン",
+      "series": "水性ホビーカラー",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C138"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N94"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H95",
+      "name": "スモークグレー",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C101"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N95"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H96",
+      "name": "スモークブルー",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H97",
+      "name": "蛍光イエロー",
+      "series": "水性ホビーカラー",
+      "finish": "蛍光",
+      "finish_raw": null,
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C172"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N97"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H98",
+      "name": "蛍光オレンジ",
+      "series": "水性ホビーカラー",
+      "finish": "蛍光",
+      "finish_raw": null,
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C173"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N98"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H99",
+      "name": "蛍光ピンク",
+      "series": "水性ホビーカラー",
+      "finish": "蛍光",
+      "finish_raw": null,
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C174"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N99"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H100",
+      "name": "蛍光グリーン",
+      "series": "水性ホビーカラー",
+      "finish": "蛍光",
+      "finish_raw": null,
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C175"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N100"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H101",
+      "name": "蛍光レッド",
+      "series": "水性ホビーカラー",
+      "finish": "蛍光",
+      "finish_raw": null,
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C171"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N101"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H110",
+      "name": "半光沢クリアー",
+      "series": "水性ホビーカラー",
+      "finish": "クリアー",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C181"
+        }
+      ],
+      "usage": "基本色･エアブラシコート用",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H151",
+      "name": "ホワイトパール",
+      "series": "水性ホビーカラー",
+      "finish": "パール",
+      "finish_raw": "パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "エアブラシ用",
+      "note": "2コート推奨（カタログ表記「2コート」）",
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H301",
+      "name": "グレー FS36081",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36081",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C301"
+        }
+      ],
+      "usage": "チャコールリザード迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H302",
+      "name": "グリーン FS34092",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS34092",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C302"
+        }
+      ],
+      "usage": "チャコールリザード迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H303",
+      "name": "グリーン FS34102",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS34102",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C303"
+        }
+      ],
+      "usage": "チャコールリザード迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H304",
+      "name": "オリーブドラブ FS34087",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS34087",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C304"
+        }
+      ],
+      "usage": "米空軍機ウェポン",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H305",
+      "name": "グレー FS36118",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36118",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C305"
+        }
+      ],
+      "usage": "米空軍機制空迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H306",
+      "name": "グレー FS36270",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36270",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C306"
+        }
+      ],
+      "usage": "米空軍機制空迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H307",
+      "name": "グレー FS36320",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36320",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C307"
+        }
+      ],
+      "usage": "米空軍機制空迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H308",
+      "name": "グレー FS36375",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36375",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C308"
+        }
+      ],
+      "usage": "米空軍機制空迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H309",
+      "name": "グリーン FS34079",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS34079",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C309"
+        }
+      ],
+      "usage": "米空軍機ベトナム迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H310",
+      "name": "ブラウン FS30219",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS30219",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C310"
+        }
+      ],
+      "usage": "米空軍機ベトナム迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H311",
+      "name": "グレー FS36622",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36622",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C311"
+        }
+      ],
+      "usage": "米空軍機ベトナム迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H312",
+      "name": "グリーン FS34227",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS34227",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C312"
+        }
+      ],
+      "usage": "イスラエル空軍機砂漠迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H313",
+      "name": "イエロー FS33531",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS33531",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C313"
+        }
+      ],
+      "usage": "イスラエル空軍機砂漠迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H314",
+      "name": "ブルー FS35622",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS35622",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C314"
+        }
+      ],
+      "usage": "イスラエル空軍機砂漠迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H315",
+      "name": "グレー FS16440",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": "FS16440",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C315"
+        }
+      ],
+      "usage": "米海軍機標準塗装色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H316",
+      "name": "ホワイト FS17875",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": "FS17875",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C316"
+        }
+      ],
+      "usage": "米海軍機標準塗装色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H317",
+      "name": "グレー FS36231",
+      "series": "水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": "FS36231",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C317"
+        }
+      ],
+      "usage": "米海軍機標準塗装色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H318",
+      "name": "レドーム",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C318"
+        }
+      ],
+      "usage": "米海軍機標準塗装色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H319",
+      "name": "薄松葉色",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C319"
+        }
+      ],
+      "usage": "航空自衛隊F-1迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H320",
+      "name": "濃松葉色",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C320"
+        }
+      ],
+      "usage": "航空自衛隊F-1迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H321",
+      "name": "黄土色",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C321"
+        }
+      ],
+      "usage": "航空自衛隊F-1迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H322",
+      "name": "フタロシアニンブルー",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C322"
+        }
+      ],
+      "usage": "T-2ブルーインパルスカラー",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H323",
+      "name": "ライトブルー",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C323"
+        }
+      ],
+      "usage": "T-2ブルーインパルスカラー",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H324",
+      "name": "ライトグレー",
+      "series": "水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C324"
+        }
+      ],
+      "usage": "航空自衛隊機機内色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H325",
+      "name": "グレー FS26440",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS26440",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C325"
+        }
+      ],
+      "usage": "航空自衛隊F-1迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H326",
+      "name": "ブルー FS15044",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": "FS15044",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C326"
+        }
+      ],
+      "usage": "サンダーバーズカラー",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H327",
+      "name": "レッド FS11136",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": "FS11136",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C327"
+        }
+      ],
+      "usage": "サンダーバーズカラー",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H328",
+      "name": "ブルー FS15050",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": "FS15050",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C328"
+        }
+      ],
+      "usage": "ブルーエンジェルスカラー",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H329",
+      "name": "イエロー FS13538",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": "FS13538",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C329"
+        }
+      ],
+      "usage": "ブルーエンジェルスカラー",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H330",
+      "name": "ダークグリーン BS381C/641",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "BS381C/641",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C330"
+        }
+      ],
+      "usage": "英空軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H331",
+      "name": "ダークシーグレー BS381C/638",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "BS381C/638",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C331"
+        }
+      ],
+      "usage": "英空軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H332",
+      "name": "ライトエアクラフトグレー BS381C/627",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "BS381C/627",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C332"
+        }
+      ],
+      "usage": "英空軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H333",
+      "name": "エクストラダークシーグレー BS381C/640",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "BS381C/640",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C333"
+        }
+      ],
+      "usage": "英海軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H334",
+      "name": "バーリーグレー BS4800/18B21",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "BS4800/18B21",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C334"
+        }
+      ],
+      "usage": "英空軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H335",
+      "name": "ミディアムシーグレー BS381C/637",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "BS381C/637",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C335"
+        }
+      ],
+      "usage": "英空軍機バルカン",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H336",
+      "name": "ヘンプ BS4800/10B21",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "BS4800/10B21",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C336"
+        }
+      ],
+      "usage": "英空軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H337",
+      "name": "グレイッシュブルー FS35237",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS35237",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C337"
+        }
+      ],
+      "usage": "米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H338",
+      "name": "ライトグレー FS36495",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36495",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C338"
+        }
+      ],
+      "usage": "米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H339",
+      "name": "エンジングレー FS16081",
+      "series": "水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": "FS16081",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C339"
+        }
+      ],
+      "usage": "米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H340",
+      "name": "フィールドグリーン FS34097",
+      "series": "水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS34097",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C340"
+        }
+      ],
+      "usage": "米海兵隊機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=6"
+    },
+    {
+      "no": "H511",
+      "name": "ロシアングリーン\"4BO\"WWⅡ",
+      "series": "水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": "4BO",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C511"
+        }
+      ],
+      "usage": "ソ連陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "H512",
+      "name": "ロシアングリーン\"4BO\"1947年以降",
+      "series": "水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": "4BO",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C512"
+        }
+      ],
+      "usage": "ロシア陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "H513",
+      "name": "ジャーマングレー/ドゥンケルグラウ",
+      "series": "水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C513"
+        }
+      ],
+      "usage": "ドイツ陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "H514",
+      "name": "ジャーマングレー/グラウ",
+      "series": "水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C514"
+        }
+      ],
+      "usage": "ドイツ陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "H515",
+      "name": "ジャーマングレー/グラウ（退色）",
+      "series": "水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "mrcolor",
+          "no": "C515"
+        }
+      ],
+      "usage": "ドイツ陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HCR1",
+      "name": "シアン",
+      "series": "水性ホビーカラー 色ノ源《イロノモト》",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "原色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HCR2",
+      "name": "マゼンタ",
+      "series": "水性ホビーカラー 色ノ源《イロノモト》",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "原色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HCR3",
+      "name": "イエロー",
+      "series": "水性ホビーカラー 色ノ源《イロノモト》",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "原色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HSM01",
+      "name": "スーパーファインシルバー",
+      "series": "水性ホビーカラー スーパーメタリック",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HSM02",
+      "name": "スーパーファインゴールド",
+      "series": "水性ホビーカラー スーパーメタリック",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HM01",
+      "name": "ライトニンググレー1",
+      "series": "水性ホビーカラー MODEL ART",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HM02",
+      "name": "ライトニンググレー2",
+      "series": "水性ホビーカラー MODEL ART",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HJ01",
+      "name": "グローホワイト",
+      "series": "水性ホビーカラーHJ",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HJ02",
+      "name": "ピンクレッド",
+      "series": "水性ホビーカラーHJ",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HJ03",
+      "name": "マスタードイエロー",
+      "series": "水性ホビーカラーHJ",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HJ04",
+      "name": "アースブルー",
+      "series": "水性ホビーカラーHJ",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HJ05",
+      "name": "モスグリーン",
+      "series": "水性ホビーカラーHJ",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HJ06",
+      "name": "アッシュパープル",
+      "series": "水性ホビーカラーHJ",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HJ07",
+      "name": "プロトタイプオレンジ",
+      "series": "水性ホビーカラーHJ",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HJ08",
+      "name": "ウォームグレー",
+      "series": "水性ホビーカラーHJ",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HCD01",
+      "name": "ラベンダー",
+      "series": "Classy'n Dressy 水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HCD02",
+      "name": "チューリップ",
+      "series": "Classy'n Dressy 水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HCD03",
+      "name": "サクラ",
+      "series": "Classy'n Dressy 水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HCD04",
+      "name": "ギンセンカ",
+      "series": "Classy'n Dressy 水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HCD05",
+      "name": "ミモザ",
+      "series": "Classy'n Dressy 水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HCD06",
+      "name": "クローバー",
+      "series": "Classy'n Dressy 水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HCD07",
+      "name": "ブルースター",
+      "series": "Classy'n Dressy 水性ホビーカラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=7"
+    },
+    {
+      "no": "HLP101",
+      "name": "ステライエロー",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP102",
+      "name": "ステラグリーン",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP103",
+      "name": "ステラターコイズ",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP104",
+      "name": "ステラオレンジ",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP105",
+      "name": "ステラワインレッド",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP106",
+      "name": "ステラレモンイエロー",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP107",
+      "name": "ステラローズピンク",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP108",
+      "name": "ステラスカイブルー",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP109",
+      "name": "ステラジャジーブルー",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP110",
+      "name": "ステラトリリアントパール",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP111",
+      "name": "ステラベビーブルー",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP112",
+      "name": "ステラパープル",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP113",
+      "name": "ステラワカクサグリーン",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP114",
+      "name": "ステラアマゾナイト",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP115",
+      "name": "ステラカームブルー",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP116",
+      "name": "ステラビザンティウム",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP117",
+      "name": "ステラピンク",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HLP118",
+      "name": "ステラレッド",
+      "series": "LINKL PLANETカラー（水性ホビーカラー）",
+      "finish": "パール",
+      "finish_raw": "ｗ/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HMS01",
+      "name": "ボディーカラーA",
+      "series": "30 MINUTES SISTERSカラー（水性ホビーカラー）",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "ベース用",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HMS02",
+      "name": "ボディーカラーB",
+      "series": "30 MINUTES SISTERSカラー（水性ホビーカラー）",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "ベース用",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HMS03",
+      "name": "ボディーカラーC",
+      "series": "30 MINUTES SISTERSカラー（水性ホビーカラー）",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "ベース用",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HMS04",
+      "name": "ペールクリアーレッド",
+      "series": "30 MINUTES SISTERSカラー（水性ホビーカラー）",
+      "finish": "クリアー",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "シャドウ・カラー調整用",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HMS05",
+      "name": "ペールクリアーオレンジ",
+      "series": "30 MINUTES SISTERSカラー（水性ホビーカラー）",
+      "finish": "クリアー",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "シャドウ・カラー調整用",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HMS06",
+      "name": "ペールクリアーブラウン",
+      "series": "30 MINUTES SISTERSカラー（水性ホビーカラー）",
+      "finish": "クリアー",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "シャドウ・カラー調整用",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HMS07",
+      "name": "クリアーホワイト",
+      "series": "30 MINUTES SISTERSカラー（水性ホビーカラー）",
+      "finish": "クリアー",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "仕上げコート用",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HMS08",
+      "name": "スムースパールコート",
+      "series": "30 MINUTES SISTERSカラー（水性ホビーカラー）",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "仕上げコート用",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HDQ01",
+      "name": "スライムブルー",
+      "series": "ドラゴンクエスト水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HDQ02",
+      "name": "スライムベスオレンジ",
+      "series": "ドラゴンクエスト水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HDQ03",
+      "name": "ライムスライムグリーン",
+      "series": "ドラゴンクエスト水性ホビーカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HDQ04",
+      "name": "ドラキーダークブルー",
+      "series": "ドラゴンクエスト水性ホビーカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HDQ101",
+      "name": "メタルスライムシルバー",
+      "series": "ドラゴンクエスト水性ホビーカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HEV101",
+      "name": "エヴァパープル",
+      "series": "水性エヴァンゲリオンカラー（3色セット）",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HEV102",
+      "name": "エヴァライムグリーン",
+      "series": "水性エヴァンゲリオンカラー（3色セット）",
+      "finish": "蛍光",
+      "finish_raw": "蛍光",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HEV103",
+      "name": "エヴァオレンジイエロー",
+      "series": "水性エヴァンゲリオンカラー（3色セット）",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HV01",
+      "name": "AT グリーン",
+      "series": "水性ボトムズカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HV02",
+      "name": "AT ライトグリーン",
+      "series": "水性ボトムズカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HV03",
+      "name": "AT ブルーグレー",
+      "series": "水性ボトムズカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HV04",
+      "name": "AT ライトグレー",
+      "series": "水性ボトムズカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "HV05",
+      "name": "AT ダークブルー",
+      "series": "水性ボトムズカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    }
+  ]
+}

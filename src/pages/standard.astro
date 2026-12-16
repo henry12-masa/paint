@@ -1,0 +1,66 @@
+---
+import Base from "../layouts/Base.astro";
+import Chip from "../components/Chip.astro";
+import AdUnit from "../components/AdUnit.astro";
+import { BRANDS, indexOf, loadPaints, type Paint } from "../lib/paints";
+
+const data = await loadPaints(Astro.url.origin);
+const index = indexOf(data.paints);
+const byStd = new Map<string, Paint[]>();
+for (const p of data.paints) for (const s of p.stds ?? []) byStd.set(s, [...(byStd.get(s) ?? []), p]);
+const KINDS = [
+	{ prefix: "RLM", label: "RLM(ドイツ空軍機の色)", note: "第二次世界大戦期のドイツ空軍が定めた色の番号です。" },
+	{ prefix: "FS", label: "FS595(アメリカ連邦規格)", note: "アメリカの連邦規格で、5桁の番号の1桁目がつや(1=光沢、2=半光沢、3=つや消し)を表します。" },
+	{ prefix: "RAL", label: "RAL(ドイツの工業規格色)", note: "ドイツ陸軍の車両色などに使われた番号です。" },
+	{ prefix: "BS", label: "BS(イギリス規格)", note: "イギリスの規格色です。" },
+];
+const num = (s: string) => Number(s.replace(/\D/g, ""));
+const groups = KINDS.map((k) => ({
+	...k,
+	codes: [...byStd.keys()].filter((s) => s.startsWith(k.prefix) && /^\d/.test(s.slice(k.prefix.length))).sort((a, b) => num(a) - num(b)),
+})).filter((g) => g.codes.length);
+Astro.response.headers.set("Cache-Control", "public, max-age=3600");
+---
+
+<Base title="規格色(RLM・FS)から塗料の番号を引く" description="RLM74やFS36375など、規格色の番号からMr.カラー・水性ホビーカラー・タミヤ・ガイアカラーの塗料を引ける一覧です。">
+	<header class="band intro">
+		<div class="frame">
+			<p class="eyebrow">Standard colors</p>
+			<h1 class="intro__title">規格色から引く</h1>
+			<p class="intro__lead">飛行機や戦車の塗装図は、RLMやFSといった規格の番号で色を指定していることがあります。各社の色名に書かれている規格番号を集めました。</p>
+		</div>
+	</header>
+	<section class="band section">
+		<div class="frame">
+			{groups.length === 0 && <p class="note">規格色の番号を持つ塗料はまだ収録されていません。</p>}
+			{
+				groups.map((g) => (
+					<section class="std-group">
+						<h2 class="section-head__title">{g.label}</h2>
+						<p class="note">{g.note}</p>
+						<div class="table-wrap">
+							<table class="match-table">
+								<thead>
+									<tr><th scope="col">規格</th>{BRANDS.map((b) => <th scope="col">{b.label}</th>)}</tr>
+								</thead>
+								<tbody>
+									{g.codes.map((s) => (
+										<tr id={s}>
+											<th scope="row">{s}</th>
+											{BRANDS.map((b) => {
+												const list = (byStd.get(s) ?? []).filter((p) => p.b === b.slug);
+												return <td>{list.length ? list.map((p) => <Chip index={index} brand={p.b} no={p.n} named />) : <span class="muted">—</span>}</td>;
+											})}
+										</tr>
+									))}
+								</tbody>
+							</table>
+						</div>
+					</section>
+				))
+			}
+			<p class="note">同じ規格の番号でも、メーカーごとに参考にした資料や色の解釈が違うことがあり、並べると差が見えることがあります。</p>
+			<AdUnit kind="article" />
+		</div>
+	</section>
+</Base>

@@ -1,0 +1,37 @@
+/*
+  theme.css -- テーマの上書き。デザイントークンの既定値は tokens.css にある。
+  色は light-dark(<ライト>, <ダーク>) で両モードを指定する。
+*/
+
+/* ---- 糸いろ対応表: 藍染めの紺と、茜の赤。生成りの布のような地色 ---- */
+:root {
+	--color-bg: light-dark(#f8f5ee, #0e0f12);
+	--color-surface: light-dark(#fffdf8, #16181d);
+	--color-fill: light-dark(#f0ebdf, #1f2228);
+	--color-fill-strong: light-dark(#e5dfd0, #2a2e36);
+
+	--color-brand: light-dark(#23426e, #9bbbe6);
+	--color-brand-hover: light-dark(#1a3357, #bcd2ef);
+	--color-on-brand: light-dark(#ffffff, #0c1420);
+
+	--color-accent: light-dark(#b4413c, #ec8f85);
+	--color-accent-soft: light-dark(#f8e6e0, #2c1a18);
+	--color-accent-ink: light-dark(#8c2f2a, #f2aea6);
+
+	--font-heading: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", "Noto Serif CJK JP", serif;
+	--font-weight-heading: 700;
+	--font-weight-display: 700;
+	--tracking-tight: -0.01em;
+	--tracking-snug: 0;
+}
+
+/* 本文は日本語向けに少しゆったり */
+.prose {
+	line-height: 1.95;
+}
+
+/* 日本語の見出しを文節で折り返す(対応ブラウザのみ) */
+h1, h2, h3, .feature__title {
+	word-break: auto-phrase;
+	text-wrap: balance;
+}

@@ -1,0 +1,5688 @@
+{
+  "fetched": "2026-12-08",
+  "sources": [
+    "https://www.mr-hobby.com/ja/dl/catalog?category=color_chart",
+    "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf",
+    "https://www.mr-hobby.com/ja/products/detail/1",
+    "https://www.mr-hobby.com/ja/products/detail/2947",
+    "https://www.mr-hobby.com/ja/products/detail/2939",
+    "https://www.mr-hobby.com/ja/products/detail/2940"
+  ],
+  "note": "出典はGSIクレオス公式「Mr.HOBBY 2026年版 カラーチャート」(PDF)。near は色見本内に印刷された公式の近似色番号（Mr.カラー側の H=水性ホビーカラー / N=アクリジョン、水性ホビーカラー側の C=Mr.カラー / N=アクリジョン）。finish_raw はカタログ表記の原文。3/4つや消し・添加剤などは finish を「その他」にした。usage はカタログの用途表記。status はカタログ掲載品を「現行」とした。",
+  "items": [
+    {
+      "no": "C1",
+      "name": "ホワイト（白）",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H1"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N1"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C2",
+      "name": "ブラック（黒）",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H2"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N2"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C3",
+      "name": "レッド（赤）",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H3"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N3"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C4",
+      "name": "イエロー（黄）",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H4"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N4"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C5",
+      "name": "ブルー（青）",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H5"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N5"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C6",
+      "name": "グリーン（緑）",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H6"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N6"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C7",
+      "name": "ブラウン（茶）",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H7"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N7"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C8",
+      "name": "シルバー（銀）",
+      "series": "Mr.カラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H8"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N8"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C9",
+      "name": "ゴールド（金）",
+      "series": "Mr.カラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H9"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N9"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C10",
+      "name": "カッパー（銅）",
+      "series": "Mr.カラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H10"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N10"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C11",
+      "name": "ガルグレー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H51"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N51"
+        }
+      ],
+      "usage": "現用米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C12",
+      "name": "オリーブドラブ（1）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H52"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N52"
+        }
+      ],
+      "usage": "米陸･空軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C13",
+      "name": "ニュートラルグレー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H53"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N22"
+        }
+      ],
+      "usage": "米陸･空軍機下面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C14",
+      "name": "ネイビーブルー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H54"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N54"
+        }
+      ],
+      "usage": "米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C15",
+      "name": "暗緑色（中島系）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "中島系",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H59"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N36"
+        }
+      ],
+      "usage": "中島系 日本海軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C16",
+      "name": "濃緑色",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H60"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N60"
+        }
+      ],
+      "usage": "日本陸軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C17",
+      "name": "RLM71 ダークグリーン",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM71",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H64"
+        }
+      ],
+      "usage": "ドイツ空軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C18",
+      "name": "RLM70 ブラックグリーン",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM70",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H65"
+        }
+      ],
+      "usage": "ドイツ空軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C19",
+      "name": "サンディブラウン",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "ドイツ空軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C20",
+      "name": "ライトブルー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "ドイツ空軍機下面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C21",
+      "name": "ミドルストーン",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H71"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N71"
+        }
+      ],
+      "usage": "英空軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C22",
+      "name": "ダークアース",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H72"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N72"
+        }
+      ],
+      "usage": "英空軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C23",
+      "name": "ダークグリーン（2）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H73"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N73"
+        }
+      ],
+      "usage": "英空･海軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C25",
+      "name": "ダークシーグレー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H75"
+        }
+      ],
+      "usage": "英空軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C26",
+      "name": "ダックエッググリーン（スカイ）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H74"
+        }
+      ],
+      "usage": "英空･海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C27",
+      "name": "機体内部色",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H58"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N58"
+        }
+      ],
+      "usage": "米陸･海軍機機内色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C28",
+      "name": "黒鉄色",
+      "series": "Mr.カラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H18"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N18"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C29",
+      "name": "艦底色（ココアブラウン）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H17"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N17"
+        }
+      ],
+      "usage": "軍艦船底色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C30",
+      "name": "フラットベース・スタンダード",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": null,
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H40"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N40"
+        }
+      ],
+      "usage": "つや消し用添加剤",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C31",
+      "name": "軍艦色（1）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H82"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N82"
+        }
+      ],
+      "usage": "米海軍軍艦色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C32",
+      "name": "軍艦色（2）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H83"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N83"
+        }
+      ],
+      "usage": "日本海軍横須賀工廠色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C33",
+      "name": "つや消しブラック",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H12"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N12"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C34",
+      "name": "スカイブルー",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H25"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N25"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C35",
+      "name": "明灰白色（三菱系）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "三菱系",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H61"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N61"
+        }
+      ],
+      "usage": "三菱系 日本海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C36",
+      "name": "RLM74 グレーグリーン",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM74",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H68"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N68"
+        }
+      ],
+      "usage": "ドイツ空軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C37",
+      "name": "RLM75 グレーバイオレット",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM75",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H69"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N69"
+        }
+      ],
+      "usage": "ドイツ空軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C38",
+      "name": "オリーブドラブ（2）",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H78"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N78"
+        }
+      ],
+      "usage": "米陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C39",
+      "name": "ダークイエロー（サンディイエロー）",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H79"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N79"
+        }
+      ],
+      "usage": "ドイツ陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C40",
+      "name": "ジャーマングレー（フィールドグレー1）",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": "フィールドグレー1",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H32"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N32"
+        }
+      ],
+      "usage": "ドイツ陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C41",
+      "name": "レッドブラウン",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H47"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N47"
+        }
+      ],
+      "usage": "ドイツ陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C42",
+      "name": "マホガニー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H84"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N84"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C43",
+      "name": "ウッドブラウン",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H37"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N37"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C44",
+      "name": "タン（ライトブラウン）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H27"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N27"
+        }
+      ],
+      "usage": "帆船･軍艦甲板色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C45",
+      "name": "セールカラー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H85"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N85"
+        }
+      ],
+      "usage": "帆船色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C46",
+      "name": "クリアー（透明）",
+      "series": "Mr.カラー",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H30"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N30"
+        }
+      ],
+      "usage": "基本色･エアブラシコート用",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C47",
+      "name": "クリアーレッド",
+      "series": "Mr.カラー",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H90"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N90"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C48",
+      "name": "クリアーイエロー",
+      "series": "Mr.カラー",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H91"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N91"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C49",
+      "name": "クリアーオレンジ",
+      "series": "Mr.カラー",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H92"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N92"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C50",
+      "name": "クリアーブルー",
+      "series": "Mr.カラー",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H93"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N93"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C51",
+      "name": "薄茶色",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H44"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N44"
+        }
+      ],
+      "usage": "基本色･フィギュア",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C52",
+      "name": "フィールドグレー2（オリーブグレー）",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": "フィールドグレー2",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H48"
+        }
+      ],
+      "usage": "ドイツ陸軍軍服色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C54",
+      "name": "カーキグリーン",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H80"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N80"
+        }
+      ],
+      "usage": "米陸軍軍服色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C55",
+      "name": "カーキ",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H81"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N81"
+        }
+      ],
+      "usage": "日本･英陸軍軍服色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C56",
+      "name": "明灰緑色（中島系）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "中島系",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "acrysion",
+          "no": "N62"
+        }
+      ],
+      "usage": "日本陸･海軍機全面･下面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C57",
+      "name": "青竹色",
+      "series": "Mr.カラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H63"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N63"
+        }
+      ],
+      "usage": "日本陸･海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C58",
+      "name": "黄橙色（オレンジイエロー）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H24"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N24"
+        }
+      ],
+      "usage": "基本色･日本機識別マーク",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C59",
+      "name": "オレンジ（橙）",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H14"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N14"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C60",
+      "name": "RLM02 グレー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM02",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H70"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N70"
+        }
+      ],
+      "usage": "ドイツ空軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C61",
+      "name": "焼鉄色",
+      "series": "Mr.カラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H76"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N76"
+        }
+      ],
+      "usage": "基本色･排気管",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C62",
+      "name": "つや消しホワイト",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H11"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N11"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C63",
+      "name": "ピンク（桃）",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H19"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N19"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C64",
+      "name": "ルマングリーン（黄緑）",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H16"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N16"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C65",
+      "name": "インディブルー",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H15"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N15"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C66",
+      "name": "デイトナグリーン",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H26"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N26"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C67",
+      "name": "パープル（紫）",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H39"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N39"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C68",
+      "name": "モンザレッド",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H86"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N86"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C69",
+      "name": "グランプリホワイト",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H21"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N21"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C70",
+      "name": "ダークグリーン",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "ドイツ陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C71",
+      "name": "ミッドナイトブルー",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H55"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N55"
+        }
+      ],
+      "usage": "米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C72",
+      "name": "ミディアムブルー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H56"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N56"
+        }
+      ],
+      "usage": "米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C73",
+      "name": "エアクラフトグレー",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H57"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N57"
+        }
+      ],
+      "usage": "現用米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C74",
+      "name": "エアスペリオリティーブルー",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "現用米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C75",
+      "name": "メタリックレッド",
+      "series": "Mr.カラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H87"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N87"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C76",
+      "name": "メタリックブルー",
+      "series": "Mr.カラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H88"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N88"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C77",
+      "name": "メタリックグリーン",
+      "series": "Mr.カラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H89"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N89"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C78",
+      "name": "メタルブラック",
+      "series": "Mr.カラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H28"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N28"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C79",
+      "name": "シャインレッド（朱色）",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H23"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N23"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C80",
+      "name": "コバルトブルー",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H35"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N35"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C81",
+      "name": "あずき色（赤２号）",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H33"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N33"
+        }
+      ],
+      "usage": "基本色･電車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C90",
+      "name": "シャインシルバー",
+      "series": "Mr.カラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C92",
+      "name": "セミグロスブラック",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C97",
+      "name": "灰色９号",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色･電車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C100",
+      "name": "マルーン（ワインレッド）",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H43"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N43"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C101",
+      "name": "スモークグレー",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H95"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N95"
+        }
+      ],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C104",
+      "name": "ガンクローム",
+      "series": "Mr.カラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色･エンジン",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C107",
+      "name": "キャラクターホワイト",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C108",
+      "name": "キャラクターレッド",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C109",
+      "name": "キャラクターイエロー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C110",
+      "name": "キャラクターブルー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C111",
+      "name": "キャラクターフレッシュ（1）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色･フィギュア",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C112",
+      "name": "キャラクターフレッシュ（2）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色･フィギュア",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C113",
+      "name": "RLM04 イエロー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM04",
+      "status": "現行",
+      "near": [],
+      "usage": "ドイツ空軍機識別マーク",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C114",
+      "name": "RLM23 レッド",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM23",
+      "status": "現行",
+      "near": [],
+      "usage": "ドイツ空軍機識別マーク",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C115",
+      "name": "RLM65 ライトブルー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM65",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H67"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N67"
+        }
+      ],
+      "usage": "ドイツ空軍機下面色1936～",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C116",
+      "name": "RLM66 ブラックグレー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM66",
+      "status": "現行",
+      "near": [],
+      "usage": "ドイツ空軍機機内色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C117",
+      "name": "RLM76 ライトブルー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM76",
+      "status": "現行",
+      "near": [],
+      "usage": "ドイツ空軍機下面色1941～",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C118",
+      "name": "RLM78 ライトブルー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM78",
+      "status": "現行",
+      "near": [],
+      "usage": "ドイツ空軍機下面色トロピカル",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C119",
+      "name": "RLM79 サンドイエロー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM79",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H66"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N66"
+        }
+      ],
+      "usage": "ドイツ空軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C120",
+      "name": "RLM80 オリーブグリーン",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM80",
+      "status": "現行",
+      "near": [],
+      "usage": "ドイツ空軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C121",
+      "name": "RLM81 ブラウンバイオレット",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM81",
+      "status": "現行",
+      "near": [],
+      "usage": "ドイツ空軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C122",
+      "name": "RLM82 ライトグリーン",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM82",
+      "status": "現行",
+      "near": [],
+      "usage": "ドイツ空軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C123",
+      "name": "RLM83 ダークグリーン",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "RLM83",
+      "status": "現行",
+      "near": [],
+      "usage": "ドイツ空軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C124",
+      "name": "暗緑色（三菱系）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "三菱系",
+      "status": "現行",
+      "near": [],
+      "usage": "三菱系 日本海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C125",
+      "name": "カウリング色",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本戦闘機カウリング",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C126",
+      "name": "コクピット色（三菱系）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "三菱系",
+      "status": "現行",
+      "near": [],
+      "usage": "三菱系 日本海軍機機内色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C127",
+      "name": "コクピット色（中島系）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "中島系",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "acrysion",
+          "no": "N127"
+        }
+      ],
+      "usage": "中島系 日本海軍機機内色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C128",
+      "name": "灰緑色",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本陸軍機全面･下面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C129",
+      "name": "濃緑色（中島系）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "中島系",
+      "status": "現行",
+      "near": [],
+      "usage": "中島系 日本陸軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C130",
+      "name": "濃緑色（川崎系）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "川崎系",
+      "status": "現行",
+      "near": [],
+      "usage": "川崎系 日本陸軍機上面色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C131",
+      "name": "赤褐色",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本戦闘機プロペラ",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C132",
+      "name": "土草色",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C135",
+      "name": "ロシアングリーン（1）",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "ソ連陸軍戦車色 前期",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C136",
+      "name": "ロシアングリーン（2）",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "ソ連陸軍戦車色 後期",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C137",
+      "name": "タイヤブラック",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H77"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N77"
+        }
+      ],
+      "usage": "基本色･タイヤ",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C138",
+      "name": "クリアーグリーン",
+      "series": "Mr.カラー",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H94"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N94"
+        }
+      ],
+      "usage": "基本色 蛍光色を塗る際は、",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C151",
+      "name": "ホワイトパール",
+      "series": "Mr.カラー",
+      "finish": "パール",
+      "finish_raw": "パールコート",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "自動車色（エアブラシ用）",
+      "note": "2コート推奨（カタログ表記「2コート」）",
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C156",
+      "name": "スーパーホワイト",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C158",
+      "name": "スーパーイタリアンレッド",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色･自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C159",
+      "name": "スーパーシルバー",
+      "series": "Mr.カラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "自動車色（エアブラシ用）",
+      "note": "2コート推奨（カタログ表記「2コート」）",
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C171",
+      "name": "蛍光レッド",
+      "series": "Mr.カラー",
+      "finish": "蛍光",
+      "finish_raw": null,
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H101"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N101"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C172",
+      "name": "蛍光イエロー",
+      "series": "Mr.カラー",
+      "finish": "蛍光",
+      "finish_raw": null,
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H97"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N97"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C173",
+      "name": "蛍光オレンジ",
+      "series": "Mr.カラー",
+      "finish": "蛍光",
+      "finish_raw": null,
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H98"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N98"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C174",
+      "name": "蛍光ピンク",
+      "series": "Mr.カラー",
+      "finish": "蛍光",
+      "finish_raw": null,
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H99"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N99"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C175",
+      "name": "蛍光グリーン",
+      "series": "Mr.カラー",
+      "finish": "蛍光",
+      "finish_raw": null,
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H100"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N100"
+        }
+      ],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C181",
+      "name": "スーパークリア半光沢",
+      "series": "Mr.カラー",
+      "finish": "クリアー",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H110"
+        }
+      ],
+      "usage": "基本色･エアブラシコート用",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C182",
+      "name": "スーパークリアー つや消し",
+      "series": "Mr.カラー",
+      "finish": "クリアー",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H20"
+        },
+        {
+          "brand": "acrysion",
+          "no": "N20"
+        }
+      ],
+      "usage": "基本色･エアブラシコート用",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C183",
+      "name": "スーパークリアーグレートーン",
+      "series": "Mr.カラー",
+      "finish": "クリアー",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色･エアブラシコート用",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C188",
+      "name": "フラットベース あらめ・ラフ",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": null,
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "つや消し用添加剤",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C189",
+      "name": "フラットベース なめらか・スムース",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": null,
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "つや消し用添加剤",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C301",
+      "name": "グレー FS36081",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36081",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H301"
+        }
+      ],
+      "usage": "チャコールリザード迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C302",
+      "name": "グリーン FS34092",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS34092",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H302"
+        }
+      ],
+      "usage": "チャコールリザード迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C303",
+      "name": "グリーン FS34102",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS34102",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H303"
+        }
+      ],
+      "usage": "チャコールリザード迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C304",
+      "name": "オリーブドラブ FS34087",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS34087",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H304"
+        }
+      ],
+      "usage": "米空軍機ウェポン",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C305",
+      "name": "グレー FS36118",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36118",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H305"
+        }
+      ],
+      "usage": "米空軍機制空迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C306",
+      "name": "グレー FS36270",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36270",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H306"
+        }
+      ],
+      "usage": "米空軍機制空迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C307",
+      "name": "グレー FS36320",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36320",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H307"
+        }
+      ],
+      "usage": "米空軍機制空迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C308",
+      "name": "グレー FS36375",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36375",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H308"
+        }
+      ],
+      "usage": "米空軍機制空迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C309",
+      "name": "グリーン FS34079",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS34079",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H309"
+        }
+      ],
+      "usage": "米空軍機ベトナム迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C310",
+      "name": "ブラウン FS30219",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS30219",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H310"
+        }
+      ],
+      "usage": "米空軍機ベトナム迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C311",
+      "name": "グレー FS36622",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36622",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H311"
+        }
+      ],
+      "usage": "米空軍機ベトナム迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C312",
+      "name": "グリーン FS34227",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS34227",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H312"
+        }
+      ],
+      "usage": "イスラエル空軍機砂漠迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C313",
+      "name": "イエロー FS33531",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS33531",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H313"
+        }
+      ],
+      "usage": "イスラエル空軍機砂漠迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C314",
+      "name": "ブルー FS35622",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS35622",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H314"
+        }
+      ],
+      "usage": "イスラエル空軍機砂漠迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C315",
+      "name": "グレー FS16440",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": "FS16440",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H315"
+        }
+      ],
+      "usage": "米海軍機標準塗装色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C316",
+      "name": "ホワイト FS17875",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": "FS17875",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H316"
+        }
+      ],
+      "usage": "米海軍機標準塗装色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C317",
+      "name": "グレー FS36231",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": "FS36231",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H317"
+        }
+      ],
+      "usage": "米海軍機標準塗装色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C318",
+      "name": "レドーム",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H318"
+        }
+      ],
+      "usage": "米海軍機標準塗装色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C319",
+      "name": "薄松葉色",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H319"
+        }
+      ],
+      "usage": "航空自衛隊F-1迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C320",
+      "name": "濃松葉色",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H320"
+        }
+      ],
+      "usage": "航空自衛隊F-1迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C321",
+      "name": "黄土色",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H321"
+        }
+      ],
+      "usage": "航空自衛隊F-1迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C322",
+      "name": "フタロシアニンブルー",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H322"
+        }
+      ],
+      "usage": "T-2ブルーインパルスカラー",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C323",
+      "name": "ライトブルー",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H323"
+        }
+      ],
+      "usage": "T-2ブルーインパルスカラー",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C324",
+      "name": "ライトグレー",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H324"
+        }
+      ],
+      "usage": "航空自衛隊機機内色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C325",
+      "name": "グレー FS26440",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS26440",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H325"
+        }
+      ],
+      "usage": "航空自衛隊F-1迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C326",
+      "name": "ブルー FS15044",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": "FS15044",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H326"
+        }
+      ],
+      "usage": "サンダーバーズカラー",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C327",
+      "name": "レッド FS11136",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": "FS11136",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H327"
+        }
+      ],
+      "usage": "サンダーバーズカラー",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C328",
+      "name": "ブルー FS15050",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": "FS15050",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H328"
+        }
+      ],
+      "usage": "ブルーエンジェルスカラー",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C329",
+      "name": "イエロー FS13538",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": "FS13538",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H329"
+        }
+      ],
+      "usage": "ブルーエンジェルスカラー",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C330",
+      "name": "ダークグリーン BS381C/641",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "BS381C/641",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H330"
+        }
+      ],
+      "usage": "英空軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C331",
+      "name": "ダークシーグレー BS381C/638",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "BS381C/638",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H331"
+        }
+      ],
+      "usage": "英空軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C332",
+      "name": "ライトエアクラフトグレー BS381C/627",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "BS381C/627",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H332"
+        }
+      ],
+      "usage": "英空軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C333",
+      "name": "エクストラダークシーグレー BS381C/640",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "BS381C/640",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H333"
+        }
+      ],
+      "usage": "英海軍機迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C334",
+      "name": "バーリーグレー BS4800/18B21",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "BS4800/18B21",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H334"
+        }
+      ],
+      "usage": "英空軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C335",
+      "name": "ミディアムシーグレー BS381C/637",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "BS381C/637",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H335"
+        }
+      ],
+      "usage": "英空軍機バルカン",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=1"
+    },
+    {
+      "no": "C336",
+      "name": "ヘンプ BS4800/10B21",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "BS4800/10B21",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H336"
+        }
+      ],
+      "usage": "英空軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C337",
+      "name": "グレイッシュブルー FS35237",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS35237",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H337"
+        }
+      ],
+      "usage": "米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C338",
+      "name": "ライトグレー FS36495",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36495",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H338"
+        }
+      ],
+      "usage": "米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C339",
+      "name": "エンジングレー FS16081",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": "FS16081",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H339"
+        }
+      ],
+      "usage": "米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C340",
+      "name": "フィールドグリーン FS34097",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS34097",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H340"
+        }
+      ],
+      "usage": "米海兵隊機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C351",
+      "name": "ジンク・クロメイト タイプⅠ FS34151",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": "FS34151",
+      "status": "現行",
+      "near": [],
+      "usage": "WWⅡ米空軍･英空軍機内色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C352",
+      "name": "クロメイトイエロープライマー FS33481",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": "FS33481",
+      "status": "現行",
+      "near": [],
+      "usage": "WWⅡ米空軍･英空軍機内色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C361",
+      "name": "ダークグリーン BS641",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": "BS641",
+      "status": "現行",
+      "near": [],
+      "usage": "WWⅡ英空軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C362",
+      "name": "オーシャングレー",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "WWⅡ英空軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C363",
+      "name": "ミディアムシーグレー BS637",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": "BS637",
+      "status": "現行",
+      "near": [],
+      "usage": "WWⅡ英空軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C364",
+      "name": "エアクラフトグレーグリーン BS283",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": "BS283",
+      "status": "現行",
+      "near": [],
+      "usage": "WWⅡ米空軍･英空軍機内色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C365",
+      "name": "グロスシーブルー FS15042",
+      "series": "Mr.カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": "FS15042",
+      "status": "現行",
+      "near": [],
+      "usage": "WWⅡ米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C366",
+      "name": "インターミディエートブルー FS35164",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": "FS35164",
+      "status": "現行",
+      "near": [],
+      "usage": "WWⅡ米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C367",
+      "name": "ブルーグレー FS35189",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": "FS35189",
+      "status": "現行",
+      "near": [],
+      "usage": "WWⅡ米海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C368",
+      "name": "スカイ BS381C/210",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": "BS381C/210",
+      "status": "現行",
+      "near": [],
+      "usage": "WWⅡ英空軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C369",
+      "name": "ダークアース BS381C/450",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": "BS381C/450",
+      "status": "現行",
+      "near": [],
+      "usage": "WWⅡ英空軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C370",
+      "name": "エイザーブルー",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "WWⅡ英空軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C374",
+      "name": "シャロウオーシャンブルー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "航空自衛隊機洋上迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C375",
+      "name": "ディープオーシャンブルー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "航空自衛隊機洋上迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C376",
+      "name": "レドームグレー",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "航空自衛隊機洋上迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C383",
+      "name": "暗緑色（川西系）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "川西系",
+      "status": "現行",
+      "near": [],
+      "usage": "川西系 日本海軍機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C384",
+      "name": "コクピット色（川西系）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "川西系",
+      "status": "現行",
+      "near": [],
+      "usage": "川西系 日本海軍機機内色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C385",
+      "name": "紅色（日本海軍機用）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本海軍 国籍マーク色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C391",
+      "name": "機体内部色 ターコイズグリーン（ソビエト）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "ソ連空軍機内色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C392",
+      "name": "機体内部色 ブルー（ソビエト）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "ソ連空軍機内色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C393",
+      "name": "ロシアンエアクラフトブルー（2）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "ロシア軍戦闘機色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C394",
+      "name": "ダークグレー FS36176",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36176",
+      "status": "現行",
+      "near": [],
+      "usage": "米空軍機制空迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C395",
+      "name": "ミディアムグレー FS36251",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": "FS36251",
+      "status": "現行",
+      "near": [],
+      "usage": "米空軍機制空迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C511",
+      "name": "ロシアングリーン\"4BO\"WWⅡ",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": "4BO",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H511"
+        }
+      ],
+      "usage": "ソ連陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C512",
+      "name": "ロシアングリーン\"4BO\"1947年以降",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": "4BO",
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H512"
+        }
+      ],
+      "usage": "ロシア陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C513",
+      "name": "ジャーマングレー/ドゥンケルグラウ",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H513"
+        }
+      ],
+      "usage": "ドイツ陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C514",
+      "name": "ジャーマングレー/グラウ",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H514"
+        }
+      ],
+      "usage": "ドイツ陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C515",
+      "name": "ジャーマングレー/グラウ（退色）",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [
+        {
+          "brand": "hobby",
+          "no": "H515"
+        }
+      ],
+      "usage": "ドイツ陸軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C516",
+      "name": "濃緑色 3414",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "陸上自衛隊戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C517",
+      "name": "茶色 3606",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "陸上自衛隊戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C518",
+      "name": "OD色 2314",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "陸上自衛隊戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C519",
+      "name": "ブロンセグリュン RAL6031",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": "RAL6031",
+      "status": "現行",
+      "near": [],
+      "usage": "NATO軍･ドイツ連邦軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C520",
+      "name": "レーダァブラオン RAL8027",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": "RAL8027",
+      "status": "現行",
+      "near": [],
+      "usage": "NATO軍･ドイツ連邦軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C521",
+      "name": "テーアシュバルツ RAL9021",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": "RAL9021",
+      "status": "現行",
+      "near": [],
+      "usage": "NATO軍･ドイツ連邦軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C522",
+      "name": "土地色",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本陸軍戦車後期迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C523",
+      "name": "草色",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本陸軍戦車後期迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C524",
+      "name": "枯草色",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本陸軍戦車後期迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C525",
+      "name": "緑色",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本陸軍戦車前期迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C526",
+      "name": "茶色",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本陸軍戦車前期迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C527",
+      "name": "陸軍カーキ",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本陸軍戦車前期迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C528",
+      "name": "IDFグレー1（─1981シナイ半島）",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "イスラエル国防軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C529",
+      "name": "IDFグレー2（─1981ゴラン高原）",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "イスラエル国防軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C530",
+      "name": "IDFグレー3（現用）",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "イスラエル国防軍戦車色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C601",
+      "name": "呉海軍工廠標準色",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本海軍工廠標準色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C602",
+      "name": "佐世保海軍工廠標準色",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本海軍工廠標準色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C603",
+      "name": "舞鶴海軍工廠標準色",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本海軍工廠標準色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C604",
+      "name": "外舷21号色",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本海軍船舶迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C605",
+      "name": "外舷22号色",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本海軍船舶迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C606",
+      "name": "リノリウム色",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "日本海軍船舶迷彩色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C607",
+      "name": "灰色2704（N5）",
+      "series": "Mr.カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "海上自衛隊護衛艦色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C608",
+      "name": "暗灰色2705（N4）",
+      "series": "Mr.カラー",
+      "finish": "その他",
+      "finish_raw": "3/4つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "海上自衛隊護衛艦色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "C609",
+      "name": "滑り止め塗装部色",
+      "series": "Mr.カラー",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "海上自衛隊護衛艦色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "GX1",
+      "name": "クールホワイト",
+      "series": "Mr.カラーGX",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "GX2",
+      "name": "ウイノーブラック",
+      "series": "Mr.カラーGX",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "GX3",
+      "name": "ハーマンレッド",
+      "series": "Mr.カラーGX",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "GX4",
+      "name": "キアライエロー",
+      "series": "Mr.カラーGX",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "GX5",
+      "name": "スージーブルー",
+      "series": "Mr.カラーGX",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "GX6",
+      "name": "モウリーグリーン",
+      "series": "Mr.カラーGX",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "GX100",
+      "name": "スーパークリアーⅢ",
+      "series": "Mr.カラーGX",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "GX101",
+      "name": "GXクリアブラック",
+      "series": "Mr.クリアカラーGX",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX102",
+      "name": "GXディープクリアレッド",
+      "series": "Mr.クリアカラーGX",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX103",
+      "name": "GXディープクリアブルー",
+      "series": "Mr.クリアカラーGX",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX104",
+      "name": "GXクリアグリーン",
+      "series": "Mr.クリアカラーGX",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX105",
+      "name": "GXクリアピンク",
+      "series": "Mr.クリアカラーGX",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX106",
+      "name": "GXクリアオレンジ",
+      "series": "Mr.クリアカラーGX",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX107",
+      "name": "GXクリアパープル",
+      "series": "Mr.クリアカラーGX",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX108",
+      "name": "GXクリアバイオレット",
+      "series": "Mr.クリアカラーGX",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX109",
+      "name": "GXクリアブラウン",
+      "series": "Mr.クリアカラーGX",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX110",
+      "name": "GXクリアシルバー",
+      "series": "Mr.クリアカラーGX",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX111",
+      "name": "GXクリアゴールド",
+      "series": "Mr.クリアカラーGX",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX112",
+      "name": "スーパークリアーⅢ UVカット 光沢",
+      "series": "Mr.カラーGX",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "GX113",
+      "name": "スーパークリアーⅢ UVカット つや消し",
+      "series": "Mr.カラーGX",
+      "finish": "クリアー",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "GX114",
+      "name": "スーパースムースクリアー《つや消し》",
+      "series": "Mr.カラーGX",
+      "finish": "クリアー",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "GX121",
+      "name": "GXクリアルージュ",
+      "series": "Mr.クリアカラーGX",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX122",
+      "name": "GXクリアピーコックグリーン",
+      "series": "Mr.クリアカラーGX",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX201",
+      "name": "GXメタルブラック",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX202",
+      "name": "GXメタルレッド",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX203",
+      "name": "GXメタルイエロー",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX204",
+      "name": "GXメタルブルー",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX205",
+      "name": "GXメタルグリーン",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX206",
+      "name": "GXメタルパープル",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX207",
+      "name": "GXメタルバイオレット",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX208",
+      "name": "GXラフシルバー",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX209",
+      "name": "GXレッドゴールド",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX210",
+      "name": "GXブルーゴールド",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX211",
+      "name": "GXメタルイエローグリーン",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX212",
+      "name": "GXメタルピーチ",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX213",
+      "name": "GXホワイトシルバー",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX214",
+      "name": "GXアイスシルバー",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX215",
+      "name": "GXメタルブラッディレッド",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX216",
+      "name": "GXメタルダークブルー",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX217",
+      "name": "GXラフゴールド",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GX218",
+      "name": "GXグラファイトブラック",
+      "series": "Mr.メタリックカラーGX",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "LG1",
+      "name": "GGXホワイト",
+      "series": "Mr.カラーGGX（60ml）",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "LG2",
+      "name": "GGXブラック",
+      "series": "Mr.カラーGGX（60ml）",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "LG112",
+      "name": "GGXクリアー UVカット光沢",
+      "series": "Mr.カラーGGX（60ml）",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "LG113",
+      "name": "GGXクリアー UVカットつや消し",
+      "series": "Mr.カラーGGX（60ml）",
+      "finish": "クリアー",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "LG115",
+      "name": "GGXクリアー UVカット半光沢",
+      "series": "Mr.カラーGGX（60ml）",
+      "finish": "クリアー",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "GGX1",
+      "name": "ホワイト",
+      "series": "Mr.カラーGGX（18ml）",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/ja/products/detail/2947"
+    },
+    {
+      "no": "GGX2",
+      "name": "ブラック",
+      "series": "Mr.カラーGGX（18ml）",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/ja/products/detail/2947"
+    },
+    {
+      "no": "GGX3",
+      "name": "ハーマンレッド",
+      "series": "Mr.カラーGGX（18ml）",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/ja/products/detail/2947"
+    },
+    {
+      "no": "GGX4",
+      "name": "キアライエロー",
+      "series": "Mr.カラーGGX（18ml）",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/ja/products/detail/2947"
+    },
+    {
+      "no": "GGX5",
+      "name": "スージーブルー",
+      "series": "Mr.カラーGGX（18ml）",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/ja/products/detail/2947"
+    },
+    {
+      "no": "GGX6",
+      "name": "モウリーグリーン",
+      "series": "Mr.カラーGGX（18ml）",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/ja/products/detail/2947"
+    },
+    {
+      "no": "GGX100",
+      "name": "スーパークリアーⅣ",
+      "series": "Mr.カラーGGX（18ml）",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/ja/products/detail/2947"
+    },
+    {
+      "no": "SM201",
+      "name": "スーパーファインシルバー2",
+      "series": "Mr.カラー スーパーメタリック2",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "SM202",
+      "name": "スーパーゴールド2",
+      "series": "Mr.カラー スーパーメタリック2",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "SM203",
+      "name": "スーパーアイアン2",
+      "series": "Mr.カラー スーパーメタリック2",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "SM204",
+      "name": "スーパーステンレス2",
+      "series": "Mr.カラー スーパーメタリック2",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "SM205",
+      "name": "スーパーチタン2",
+      "series": "Mr.カラー スーパーメタリック2",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "SM206",
+      "name": "クロームシルバー2",
+      "series": "Mr.カラー スーパーメタリック2",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "SM207",
+      "name": "スーパーリッチゴールド",
+      "series": "Mr.カラー スーパーメタリック2",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "SM208",
+      "name": "スーパージュラルミン",
+      "series": "Mr.カラー スーパーメタリック2",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "SM209",
+      "name": "スーパーカッパー",
+      "series": "Mr.カラー スーパーメタリック2",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "SM210",
+      "name": "スーパーピンクゴールド",
+      "series": "Mr.カラー スーパーメタリック2",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "SM211",
+      "name": "スーパーレッドゴールド",
+      "series": "Mr.カラー スーパーメタリック2",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "SM212",
+      "name": "スーパーマットアルミ",
+      "series": "Mr.カラー スーパーメタリック2",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "UM01",
+      "name": "ウルトラシルバー",
+      "series": "Mr.カラー ウルトラメタリック",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CR1",
+      "name": "シアン",
+      "series": "Mr.カラー色ノ源《イロノモト》",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "原色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CR2",
+      "name": "マゼンタ",
+      "series": "Mr.カラー色ノ源《イロノモト》",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "原色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CR3",
+      "name": "イエロー",
+      "series": "Mr.カラー色ノ源《イロノモト》",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "原色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CRE01",
+      "name": "クランベリーレッドパール",
+      "series": "Mr.カラー リバイバル",
+      "finish": "パール",
+      "finish_raw": "パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色・自動車",
+      "note": "2コート推奨（カタログ表記「2コート」）",
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CRE02",
+      "name": "セルリアンブルー",
+      "series": "Mr.カラー リバイバル",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色・自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CRE03",
+      "name": "ブリティッシュグリーン",
+      "series": "Mr.カラー リバイバル",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色・自動車",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CV01",
+      "name": "ベルベット レッド",
+      "series": "Mr.カラー ベルベットカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CV02",
+      "name": "ベルベット ブルー",
+      "series": "Mr.カラー ベルベットカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CV03",
+      "name": "ベルベット グリーン",
+      "series": "Mr.カラー ベルベットカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CV04",
+      "name": "ベルベットパープル",
+      "series": "Mr.カラー ベルベットカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CV05",
+      "name": "ベルベットブラウン",
+      "series": "Mr.カラー ベルベットカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CV06",
+      "name": "ベルベットブラック",
+      "series": "Mr.カラー ベルベットカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CV07",
+      "name": "ベルベットベージュ",
+      "series": "Mr.カラー ベルベットカラー",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CA01",
+      "name": "グレートーン1",
+      "series": "Mr.カラー ASH&MACHINE",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CA02",
+      "name": "グレートーン2",
+      "series": "Mr.カラー ASH&MACHINE",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CA03",
+      "name": "グレートーン3",
+      "series": "Mr.カラー ASH&MACHINE",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CA04",
+      "name": "グレートーン4",
+      "series": "Mr.カラー ASH&MACHINE",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "CA05",
+      "name": "カーボングレー",
+      "series": "Mr.カラー ASH&MACHINE",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=2"
+    },
+    {
+      "no": "XC01",
+      "name": "ダイヤモンドシルバー",
+      "series": "Mr.クリスタルカラー",
+      "finish": "パール",
+      "finish_raw": "パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": "2コート推奨（カタログ表記「2コート」）",
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "XC02",
+      "name": "トパーズゴールド",
+      "series": "Mr.クリスタルカラー",
+      "finish": "パール",
+      "finish_raw": "パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": "2コート推奨（カタログ表記「2コート」）",
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "XC03",
+      "name": "ルビーレッド",
+      "series": "Mr.クリスタルカラー",
+      "finish": "パール",
+      "finish_raw": "パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": "2コート推奨（カタログ表記「2コート」）",
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "XC04",
+      "name": "アメジストパープル",
+      "series": "Mr.クリスタルカラー",
+      "finish": "パール",
+      "finish_raw": "パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": "2コート推奨（カタログ表記「2コート」）",
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "XC05",
+      "name": "サファイアブルー",
+      "series": "Mr.クリスタルカラー",
+      "finish": "パール",
+      "finish_raw": "パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": "2コート推奨（カタログ表記「2コート」）",
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "XC06",
+      "name": "トルマリングリーン ＊塗料の性質上、エアブラシでの塗装をお勧め致します。",
+      "series": "Mr.クリスタルカラー",
+      "finish": "パール",
+      "finish_raw": "パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": "2コート推奨（カタログ表記「2コート」）",
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "XC07",
+      "name": "ターコイズグリーン",
+      "series": "Mr.クリスタルカラー",
+      "finish": "パール",
+      "finish_raw": "パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": "2コート推奨（カタログ表記「2コート」）",
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "XC08",
+      "name": "ムーンストーンパール",
+      "series": "Mr.クリスタルカラー",
+      "finish": "パール",
+      "finish_raw": "パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": "2コート推奨（カタログ表記「2コート」）",
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=3"
+    },
+    {
+      "no": "CL01",
+      "name": "ホワイトピーチ",
+      "series": "Mr.カラー LASCIVUS",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL02",
+      "name": "ココアミルク",
+      "series": "Mr.カラー LASCIVUS",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL03",
+      "name": "クリアーペールレッド",
+      "series": "Mr.カラー LASCIVUS",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL04",
+      "name": "クリアーペールオレンジ",
+      "series": "Mr.カラー LASCIVUS",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL05",
+      "name": "クリアーペールブラウン",
+      "series": "Mr.カラー LASCIVUS",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL06",
+      "name": "クリアーホワイト",
+      "series": "Mr.カラー LASCIVUS",
+      "finish": "クリアー",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL07",
+      "name": "鴇羽色（ときはいろ）",
+      "series": "Mr.カラー LASCIVUS",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL08",
+      "name": "ナッツホワイト",
+      "series": "Mr.カラー LASCIVUS",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL09",
+      "name": "スムースパールコート",
+      "series": "Mr.カラー LASCIVUS",
+      "finish": "パール",
+      "finish_raw": "パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL101",
+      "name": "ブロンド",
+      "series": "Mr.カラー LASCIVUS Aura",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL102",
+      "name": "栗毛色",
+      "series": "Mr.カラー LASCIVUS Aura",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL103",
+      "name": "濡烏（ぬれがらす）",
+      "series": "Mr.カラー LASCIVUS Aura",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL104",
+      "name": "ピンクパープル",
+      "series": "Mr.カラー LASCIVUS Aura",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL105",
+      "name": "ライラック",
+      "series": "Mr.カラー LASCIVUS Aura",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL106",
+      "name": "白雪色",
+      "series": "Mr.カラー LASCIVUS Aura",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL107",
+      "name": "亜麻色",
+      "series": "Mr.カラー LASCIVUS Aura",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL108",
+      "name": "浅葱色",
+      "series": "Mr.カラー LASCIVUS Aura",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL109",
+      "name": "ライムグリーン",
+      "series": "Mr.カラー LASCIVUS Aura",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL110",
+      "name": "緋色",
+      "series": "Mr.カラー LASCIVUS Aura",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL111",
+      "name": "空色",
+      "series": "Mr.カラー LASCIVUS Aura",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL200",
+      "name": "ゴールドパールベース",
+      "series": "Mr.カラー LASCIVUS ストッキングカラー",
+      "finish": "その他",
+      "finish_raw": "パール添加剤",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "パール添加剤",
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL201",
+      "name": "ストッキングブラック",
+      "series": "Mr.カラー LASCIVUS ストッキングカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL202",
+      "name": "ストッキングブラウン",
+      "series": "Mr.カラー LASCIVUS ストッキングカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "CL203",
+      "name": "ストッキングホワイト",
+      "series": "Mr.カラー LASCIVUS ストッキングカラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=5"
+    },
+    {
+      "no": "LAC101",
+      "name": "アルマイトブラック",
+      "series": "リトルアーモリーカラー（Mr.カラー）",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "LAC102",
+      "name": "パーカーガンメタリック",
+      "series": "リトルアーモリーカラー（Mr.カラー）",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "LAC103",
+      "name": "ステンレスシルバー",
+      "series": "リトルアーモリーカラー（Mr.カラー）",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "LAC104",
+      "name": "ガンブルーメタリック",
+      "series": "リトルアーモリーカラー（Mr.カラー）",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "LAC105",
+      "name": "フラットダークアース1",
+      "series": "リトルアーモリーカラー（Mr.カラー）",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "LAC106",
+      "name": "フラットダークアース2",
+      "series": "リトルアーモリーカラー（Mr.カラー）",
+      "finish": "つや消し",
+      "finish_raw": "つや消し",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "CKA01",
+      "name": "Kawasakiライムグリーン",
+      "series": "Kawasakiライムグリーン（Mr.カラー）",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "XGC01",
+      "name": "ブリュンヒルトホワイト",
+      "series": "銀河英雄伝説カラー",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "XGC02",
+      "name": "ヒューベリオングリーン",
+      "series": "銀河英雄伝説カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "XGC03",
+      "name": "自由惑星同盟軍標準型戦艦グリーン",
+      "series": "銀河英雄伝説カラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "XAC01",
+      "name": "スティールヘイズ ダークブルー",
+      "series": "アーマード・コアカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "XAC02",
+      "name": "スティールヘイズ ダークブラウン",
+      "series": "アーマード・コアカラー",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "XUC01",
+      "name": "シルバーガルシルバー",
+      "series": "ウルトラマンカラー シルバーガル",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "XUC02",
+      "name": "シルバーガルレッド",
+      "series": "ウルトラマンカラー シルバーガル",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "XUC03",
+      "name": "シルバーガルブルー",
+      "series": "ウルトラマンカラー シルバーガル",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "XGP101",
+      "name": "大洗グレー",
+      "series": "ガールズ&パンツァーCOLOR",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "XGP102",
+      "name": "大洗ブラウン",
+      "series": "ガールズ&パンツァーCOLOR",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "XGP103",
+      "name": "聖グロリアーナカーキグリーン",
+      "series": "ガールズ&パンツァーCOLOR",
+      "finish": "半光沢",
+      "finish_raw": "半光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": null,
+      "note": null,
+      "source": "https://www.mr-hobby.com/uploads/catalogs/01KSPS461YX0JD05FJ8HRWEPJD.pdf#page=12"
+    },
+    {
+      "no": "GXD01",
+      "name": "拓海ホワイト",
+      "series": "頭文字D COLOR",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色・カーモデル",
+      "note": null,
+      "source": "https://www.mr-hobby.com/ja/products/detail/2939"
+    },
+    {
+      "no": "GXD02",
+      "name": "啓介イエロー",
+      "series": "頭文字D COLOR",
+      "finish": "パール",
+      "finish_raw": "w/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色・カーモデル",
+      "note": "2コート推奨（公式ラインナップ表記「2コート」）",
+      "source": "https://www.mr-hobby.com/ja/products/detail/2939"
+    },
+    {
+      "no": "GXD03",
+      "name": "涼介ホワイト",
+      "series": "頭文字D COLOR",
+      "finish": "パール",
+      "finish_raw": "w/パール",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色・カーモデル",
+      "note": null,
+      "source": "https://www.mr-hobby.com/ja/products/detail/2939"
+    },
+    {
+      "no": "GXD04",
+      "name": "文太ブルー",
+      "series": "頭文字D COLOR",
+      "finish": "メタリック",
+      "finish_raw": "メタリック",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色・カーモデル",
+      "note": "2コート推奨（公式ラインナップ表記「2コート」）",
+      "source": "https://www.mr-hobby.com/ja/products/detail/2939"
+    },
+    {
+      "no": "GXM86",
+      "name": "夏向レッド",
+      "series": "MF GHOST COLOR",
+      "finish": "光沢",
+      "finish_raw": "光沢",
+      "standard": null,
+      "status": "現行",
+      "near": [],
+      "usage": "基本色・カーモデル",
+      "note": null,
+      "source": "https://www.mr-hobby.com/ja/products/detail/2940"
+    }
+  ]
+}

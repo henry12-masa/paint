@@ -1,0 +1,856 @@
+{
+  "fetched": "2026-11-24",
+  "source": "https://www.tamiya.com/japan/newstopics/2017/1116lacquer_paint/",
+  "source_files": [
+    "https://www.tamiya.com/cms/img/usr/inst/paints/202404_lp.pdf",
+    "https://www.tamiya.com/cms/img/usr/inst/paints/202404_ACRYLIC_ENAMEL_LP.pdf"
+  ],
+  "format": "ページはPDF(テキスト埋め込み)へのリンク。LP基準の一覧PDF(LP/アクリル/エナメル/TS/AS列)と、X/XF・TS・AS各々からLPへの対応PDFの2種類。両者を照合済み",
+  "notes": [
+    "行はLP基準。X=アクリル対応、X_enamel=エナメル対応",
+    "LPを介さないX⇔TS⇔AS の直接対応は公式互換表に無いため行を作っていない",
+    "公式注記: 同名のアクリルやスプレー塗料などと色調が異なる場合があります"
+  ],
+  "rows": [
+    {
+      "LP": "LP-1",
+      "LP_name": "ブラック",
+      "X": "X-1",
+      "X_enamel": "X-1",
+      "TS": "TS-14",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-2",
+      "LP_name": "ホワイト",
+      "X": "X-2",
+      "X_enamel": "X-2",
+      "TS": "TS-26",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-3",
+      "LP_name": "フラットブラック",
+      "X": "XF-1",
+      "X_enamel": "XF-1",
+      "TS": "TS-6",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-4",
+      "LP_name": "フラットホワイト",
+      "X": "XF-2",
+      "X_enamel": "XF-2",
+      "TS": "TS-27",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-5",
+      "LP_name": "セミグロスブラック",
+      "X": "X-18",
+      "X_enamel": "X-18",
+      "TS": "TS-29",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-6",
+      "LP_name": "ピュアーブルー",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-93",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-7",
+      "LP_name": "ピュアーレッド",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-86",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-8",
+      "LP_name": "ピュアーイエロー",
+      "X": "X-8",
+      "X_enamel": "X-8",
+      "TS": "TS-16",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-9",
+      "LP_name": "クリヤー",
+      "X": "X-22",
+      "X_enamel": "X-22",
+      "TS": "TS-13",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-11",
+      "LP_name": "シルバー",
+      "X": "X-11",
+      "X_enamel": "X-11",
+      "TS": "TS-30",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-12",
+      "LP_name": "呉海軍工廠グレイ(日本海軍)",
+      "X": "XF-75",
+      "X_enamel": null,
+      "TS": "TS-66",
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-13",
+      "LP_name": "佐世保海軍工廠グレイ(日本海軍)",
+      "X": "XF-77",
+      "X_enamel": null,
+      "TS": "TS-67",
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-14",
+      "LP_name": "舞鶴海軍工廠グレイ(日本海軍)",
+      "X": "XF-87",
+      "X_enamel": null,
+      "TS": "TS-99",
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-15",
+      "LP_name": "横須賀海軍工廠グレイ(日本海軍)",
+      "X": "XF-91",
+      "X_enamel": null,
+      "TS": null,
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-16",
+      "LP_name": "木甲板色",
+      "X": "XF-78",
+      "X_enamel": null,
+      "TS": "TS-68",
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-17",
+      "LP_name": "リノリウム甲板色",
+      "X": "XF-79",
+      "X_enamel": null,
+      "TS": "TS-69",
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-18",
+      "LP_name": "ダルレッド",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-33",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-19",
+      "LP_name": "ガンメタル",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-38",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-20",
+      "LP_name": "ライトガンメタル",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-42",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-21",
+      "LP_name": "イタリアンレッド",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-8",
+      "AS": null,
+      "note": "TS-8は個別互換表(2024.4 TS/X/AS→LP)では「―」(LP対応なし)と記載。LP互換表とで食い違い",
+      "uncertain": true
+    },
+    {
+      "LP": "LP-22",
+      "LP_name": "フラットベース",
+      "X": "X-21",
+      "X_enamel": "X-21",
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-23",
+      "LP_name": "フラットクリヤー",
+      "X": "XF-86",
+      "X_enamel": null,
+      "TS": "TS-80",
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-24",
+      "LP_name": "セミグロスクリヤー",
+      "X": "X-35",
+      "X_enamel": null,
+      "TS": "TS-79",
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-25",
+      "LP_name": "茶色(陸上自衛隊)",
+      "X": "XF-72",
+      "X_enamel": null,
+      "TS": "TS-90",
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-26",
+      "LP_name": "濃緑色(陸上自衛隊)",
+      "X": "XF-73",
+      "X_enamel": null,
+      "TS": "TS-91",
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-27",
+      "LP_name": "ジャーマングレイ",
+      "X": "XF-63",
+      "X_enamel": "XF-63",
+      "TS": "TS-4",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-28",
+      "LP_name": "オリーブドラブ",
+      "X": "XF-62",
+      "X_enamel": "XF-62",
+      "TS": "TS-5",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-29",
+      "LP_name": "オリーブドラブ2",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-28",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-30",
+      "LP_name": "ライトサンド",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-46",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-31",
+      "LP_name": "暗緑色2(日本海軍)",
+      "X": "XF-70",
+      "X_enamel": "XF-70",
+      "TS": null,
+      "AS": "AS-21",
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-32",
+      "LP_name": "明灰白色(日本海軍)",
+      "X": "XF-12",
+      "X_enamel": "XF-12",
+      "TS": null,
+      "AS": "AS-2",
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-33",
+      "LP_name": "灰緑色(日本海軍)",
+      "X": "XF-76",
+      "X_enamel": null,
+      "TS": null,
+      "AS": "AS-29",
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-34",
+      "LP_name": "ライトグレイ",
+      "X": null,
+      "X_enamel": null,
+      "TS": null,
+      "AS": "AS-16",
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-35",
+      "LP_name": "インシグニアホワイト",
+      "X": null,
+      "X_enamel": null,
+      "TS": null,
+      "AS": "AS-20",
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-36",
+      "LP_name": "ダークゴーストグレイ",
+      "X": null,
+      "X_enamel": null,
+      "TS": null,
+      "AS": "AS-25",
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-37",
+      "LP_name": "ライトゴーストグレイ",
+      "X": null,
+      "X_enamel": null,
+      "TS": null,
+      "AS": "AS-26",
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-38",
+      "LP_name": "フラットアルミ",
+      "X": "XF-16",
+      "X_enamel": "XF-16",
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-39",
+      "LP_name": "レーシングホワイト",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-7",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-40",
+      "LP_name": "メタリックブラック",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-40",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-41",
+      "LP_name": "マイカブルー",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-50",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-42",
+      "LP_name": "マイカレッド",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-39",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-43",
+      "LP_name": "パールホワイト",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-45",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-44",
+      "LP_name": "メタリックオレンジ",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-92",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-45",
+      "LP_name": "レーシングブルー",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-51",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-46",
+      "LP_name": "ピュアーメタリックレッド",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-95",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-47",
+      "LP_name": "パールブルー",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-89",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-48",
+      "LP_name": "スパークリングシルバー",
+      "X": null,
+      "X_enamel": null,
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-49",
+      "LP_name": "パールクリヤー",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-65",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-50",
+      "LP_name": "ブライトレッド",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-49",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-51",
+      "LP_name": "ピュアーオレンジ",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-98",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-52",
+      "LP_name": "クリヤーレッド",
+      "X": "X-27",
+      "X_enamel": "X-27",
+      "TS": "TS-74",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-53",
+      "LP_name": "クリヤーオレンジ",
+      "X": "X-26",
+      "X_enamel": "X-26",
+      "TS": "TS-73",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-54",
+      "LP_name": "ダークアイアン(履帯色)",
+      "X": "XF-84",
+      "X_enamel": "XF-84",
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-55",
+      "LP_name": "ダークイエロー2(ドイツ陸軍)",
+      "X": "XF-88",
+      "X_enamel": null,
+      "TS": null,
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-56",
+      "LP_name": "ダークグリーン2(ドイツ陸軍)",
+      "X": "XF-89",
+      "X_enamel": null,
+      "TS": null,
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-57",
+      "LP_name": "レッドブラウン2(ドイツ陸軍)",
+      "X": "XF-90",
+      "X_enamel": null,
+      "TS": null,
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-58",
+      "LP_name": "NATOグリーン",
+      "X": "XF-67",
+      "X_enamel": null,
+      "TS": "TS-61",
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-59",
+      "LP_name": "NATOブラウン",
+      "X": "XF-68",
+      "X_enamel": null,
+      "TS": "TS-62",
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-60",
+      "LP_name": "NATOブラック",
+      "X": "XF-69",
+      "X_enamel": null,
+      "TS": "TS-63",
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-61",
+      "LP_name": "メタリックグレイ",
+      "X": "XF-56",
+      "X_enamel": "XF-56",
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-62",
+      "LP_name": "チタンゴールド",
+      "X": "X-31",
+      "X_enamel": "X-31",
+      "TS": "TS-87",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-63",
+      "LP_name": "チタンシルバー",
+      "X": "X-32",
+      "X_enamel": "X-32",
+      "TS": "TS-88",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-64",
+      "LP_name": "OD色(陸上自衛隊)",
+      "X": "XF-74",
+      "X_enamel": null,
+      "TS": "TS-70",
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-65",
+      "LP_name": "ラバーブラック",
+      "X": "XF-85",
+      "X_enamel": "XF-85",
+      "TS": "TS-82",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-66",
+      "LP_name": "フラットフレッシュ",
+      "X": "XF-15",
+      "X_enamel": "XF-15",
+      "TS": "TS-77",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-67",
+      "LP_name": "スモーク",
+      "X": "X-19",
+      "X_enamel": "X-19",
+      "TS": "TS-71",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-68",
+      "LP_name": "クリヤーブルー",
+      "X": "X-23",
+      "X_enamel": "X-23",
+      "TS": "TS-72",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-69",
+      "LP_name": "クリヤーイエロー",
+      "X": "X-24",
+      "X_enamel": "X-24",
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-70",
+      "LP_name": "アルミシルバー",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-17",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-71",
+      "LP_name": "シャンパンゴールド",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-75",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-72",
+      "LP_name": "マイカシルバー",
+      "X": null,
+      "X_enamel": null,
+      "TS": "TS-76",
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-73",
+      "LP_name": "カーキ",
+      "X": "XF-49",
+      "X_enamel": "XF-49",
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-74",
+      "LP_name": "フラットアース",
+      "X": "XF-52",
+      "X_enamel": "XF-52",
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-75",
+      "LP_name": "バフ",
+      "X": "XF-57",
+      "X_enamel": "XF-57",
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-76",
+      "LP_name": "イエローブラウン(DAK 1941~)",
+      "X": "XF-92",
+      "X_enamel": null,
+      "TS": null,
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-77",
+      "LP_name": "ライトブラウン(DAK 1942~)",
+      "X": "XF-93",
+      "X_enamel": null,
+      "TS": null,
+      "AS": null,
+      "note": "エナメル版の対応なし(LP互換表のエナメル欄が「―」)",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-78",
+      "LP_name": "フラットブルー",
+      "X": "XF-8",
+      "X_enamel": "XF-8",
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-79",
+      "LP_name": "フラットレッド",
+      "X": "XF-7",
+      "X_enamel": "XF-7",
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-80",
+      "LP_name": "フラットイエロー",
+      "X": "XF-3",
+      "X_enamel": "XF-3",
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-81",
+      "LP_name": "調色用ブルー",
+      "X": null,
+      "X_enamel": null,
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-82",
+      "LP_name": "調色用レッド",
+      "X": null,
+      "X_enamel": null,
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-83",
+      "LP_name": "調色用イエロー",
+      "X": null,
+      "X_enamel": null,
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-84",
+      "LP_name": "カモフラージュグレイ",
+      "X": null,
+      "X_enamel": null,
+      "TS": null,
+      "AS": "AS-33",
+      "note": "",
+      "uncertain": false
+    },
+    {
+      "LP": "LP-85",
+      "LP_name": "ミディアムエアーグレイ",
+      "X": null,
+      "X_enamel": null,
+      "TS": null,
+      "AS": null,
+      "note": "",
+      "uncertain": false
+    }
+  ]
+}
