@@ -1,6 +1,11 @@
 ---
 import Base from "../layouts/Base.astro";
-import { BRANDS, WHY } from "../lib/paints";
+import AnswerBox from "../components/AnswerBox.astro";
+import { BRANDS, WHY, loadPaints } from "../lib/paints";
+
+const { paints: all } = await loadPaints(Astro.url.origin);
+const mr = all.filter((p) => p.b === "mrcolor");
+const to = (b: string) => mr.filter((p) => p.match?.some((m) => m.b === b)).length;
 ---
 
 <Base
@@ -11,7 +16,10 @@ import { BRANDS, WHY } from "../lib/paints";
 		<div class="frame">
 			<p class="eyebrow">Bulk convert</p>
 			<h1 class="intro__title">説明書の番号をまとめて変換</h1>
-			<p class="intro__lead">説明書の塗装指示にある番号を貼り付けてください。改行、カンマ、空白のどれで区切っても読み取ります。</p>
+			<AnswerBox q="Mr.カラーの番号は、ほかの塗料の番号に変換できる?">
+				変換できる色と、できない色があります。Mr.カラー{mr.length}色のうち、対応する番号があるのは水性ホビーカラーが{to("hobby")}色、タミヤが{to("tamiya")}色、ガイアカラーが{to("gaia")}色です。
+			</AnswerBox>
+			<p class="meta-line">説明書の塗装指示にある番号を貼り付けてください。改行、カンマ、空白のどれで区切っても読み取ります。</p>
 		</div>
 	</header>
 

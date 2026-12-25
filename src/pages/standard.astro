@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import Chip from "../components/Chip.astro";
 import AdUnit from "../components/AdUnit.astro";
+import AnswerBox from "../components/AnswerBox.astro";
 import { BRANDS, indexOf, loadPaints, type Paint } from "../lib/paints";
 
 const data = await loadPaints(Astro.url.origin);
@@ -27,7 +28,9 @@ Astro.response.headers.set("Cache-Control", "public, max-age=3600");
 		<div class="frame">
 			<p class="eyebrow">Standard colors</p>
 			<h1 class="intro__title">規格色から引く</h1>
-			<p class="intro__lead">飛行機や戦車の塗装図は、RLMやFSといった規格の番号で色を指定していることがあります。各社の色名に書かれている規格番号を集めました。</p>
+			<AnswerBox q="RLMやFSの番号の色は、どの塗料で塗れる?">
+				色名に同じ規格番号が入った塗料を選びます。たとえばRLM74はMr.カラーのC36か水性ホビーカラーのH68、FS36375はMr.カラーのC308か水性ホビーカラーのH308です。このページでは{groups.map((g) => `${g.prefix} ${g.codes.length}件`).join("、")}の番号から、各社の塗料を引けます。
+			</AnswerBox>
 		</div>
 	</header>
 	<section class="band section">

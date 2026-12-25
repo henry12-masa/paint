@@ -2,6 +2,7 @@
 import Base from "../../../layouts/Base.astro";
 import Chip from "../../../components/Chip.astro";
 import AdUnit from "../../../components/AdUnit.astro";
+import AnswerBox from "../../../components/AnswerBox.astro";
 import AmazonBox from "../../../components/AmazonBox.astro";
 import { amazonForPaint } from "../../../lib/amazon";
 import { BRANDS, WHY, brandOf, familyOf, indexOf, labelOf, loadPaints, normalizeNo, paintUrl, type Why } from "../../../lib/paints";
@@ -32,13 +33,25 @@ const found = otherBrands.filter((r) => r.byWhy.length);
 const headline = found.length
 	? found.map((r) => `${r.b.label} ${r.byWhy[0].list.map((m) => m.n).join("・")}`).join(" / ")
 	: "根拠のある他社の対応は見つかっていません";
-const summary = (() => {
-	const parts = found.map((r) => {
-		const g = r.byWhy[0];
-		return `${r.b.label}は${g.list.map((m) => `${m.n}(${index.get(`${m.b}:${m.n}`)?.name ?? ""})`).join("か")}が${WHY[g.w].label}です`;
+const sameBrand = rows.find((r) => r.b.slug === brand.slug);
+/** 「H12 つや消しブラック(公式の対応)」の形。根拠はいちばん強いものだけを使う */
+const pick = (r: (typeof rows)[number]) => {
+	const g = r.byWhy[0];
+	const names = g.list.map((m) => {
+		const x = index.get(`${m.b}:${m.n}`);
+		return `${m.n} ${x?.name ?? ""}${x?.status === "廃番" ? "[廃番]" : ""}`;
 	});
-	return parts.length ? `${parts.join("。")}。` : "公式の対応、同じ規格色、同じ名前の基本色のどれも見つかりませんでした。同じ系統の色から探してください。";
-})();
+	const unsure = g.list.some((m) => m.note.includes("不確かさ")) ? "。ただし資料の読み取りに不確かさあり" : "";
+	return `${names.join("と")}(${WHY[g.w].label}${unsure})`;
+};
+const question = `${brand.label} ${p.n}(${p.name})の代わりになる塗料は?`;
+const answer = [
+	found.length
+		? `${brand.label} ${p.n} ${p.name}の代わりの候補は、${found.map((r) => `${r.b.label}の${pick(r)}`).join("、")}です。`
+		: `${brand.label} ${p.n} ${p.name}には、他社の塗料で根拠のある対応が見つかっていません。`,
+	sameBrand ? `同じ${brand.label}の別の種類では、${pick(sameBrand)}があります。` : "",
+	found.length || sameBrand ? "まったく同じ色になるとは限らないので、試し塗りで確かめてください。" : `${brand.label}以外で探すときは、同じ${family?.label}系の一覧から選んでください。`,
+].join("");
 
 const list = data.paints.filter((x) => x.b === brand.slug);
 const pos = list.findIndex((x) => x.n === p.n);
@@ -65,7 +78,7 @@ Astro.response.headers.set("Cache-Control", "public, max-age=3600");
 			<div>
 				<p class="eyebrow"><a href={`/paint/${brand.slug}`}>{brand.label}の対応表</a> / <a href={`/color/${p.fam}`}>{family?.label}</a></p>
 				<h1 class="intro__title">{brand.label} <span class="nowrap">{p.n}</span> {p.name}</h1>
-				<p class="intro__lead">{headline}</p>
+				<AnswerBox q={question}>{answer}</AnswerBox>
 				<dl class="spec">
 					<div><dt>つや</dt><dd>{p.finish}</dd></div>
 					<div><dt>種類</dt><dd>{kind}</dd></div>
@@ -80,7 +93,6 @@ Astro.response.headers.set("Cache-Control", "public, max-age=3600");
 	<section class="band section">
 		<div class="frame">
 			<h2 class="section-head__title">ほかの塗料の番号</h2>
-			<p class="paint-summary">{summary}</p>
 			<div class="table-wrap">
 				<table class="match-table">
 					<thead>

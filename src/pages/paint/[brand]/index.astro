@@ -2,6 +2,7 @@
 import Base from "../../../layouts/Base.astro";
 import PaintTable from "../../../components/PaintTable.astro";
 import AdUnit from "../../../components/AdUnit.astro";
+import AnswerBox from "../../../components/AnswerBox.astro";
 import { BRANDS, FAMILIES, brandOf, indexOf, loadPaints } from "../../../lib/paints";
 
 const brand = brandOf(Astro.params.brand ?? "");
@@ -14,6 +15,26 @@ const others = BRANDS.filter((b) => b.slug !== brand.slug).map((b) => b.label).j
 const lines = brand.slug === "tamiya" ? [...new Set(rows.map((p) => p.line).filter(Boolean))] : [];
 const fams = FAMILIES.filter((f) => rows.some((p) => p.fam === f.slug));
 const linked = rows.filter((p) => p.match?.some((m) => m.b !== brand.slug)).length;
+const linkedTo = (b: string, why?: string) => rows.filter((p) => p.match?.some((m) => m.b === b && (!why || m.why === why))).length;
+const QA: Record<typeof brand.slug, { q: string; a: string }> = {
+	mrcolor: {
+		q: "Mr.カラーと水性ホビーカラーの番号は同じ?",
+		a: `同じとは限りません。たとえばつや消しブラックは、Mr.カラーではC33、水性ホビーカラーではH12です。C1とH1、C308とH308のように数字がそろう色もあります。Mr.カラー${rows.length}色のうち${linkedTo("hobby", "official")}色には、メーカーが色見本で近い水性ホビーカラーの番号を示しています。`,
+	},
+	hobby: {
+		q: "水性ホビーカラーの代わりになるMr.カラーの番号は?",
+		a: `水性ホビーカラー${rows.length}色のうち${linkedTo("mrcolor", "official")}色は、メーカーの色見本で近いMr.カラーの番号がわかります。たとえばH12 つや消しブラックはC33です。数字が同じとは限らないので、番号ごとに下の表で確かめてください。`,
+	},
+	tamiya: {
+		q: "タミヤカラーの代わりになる他社の塗料は?",
+		a: `タミヤカラー${rows.length}番号のうち、他社に対応が見つかっているのは${linked}番号です。どれも名前とつやが同じ基本色で、メーカー公式の対応ではありません。たとえばXF-1 フラットブラックは、Mr.カラーのC33、水性ホビーカラーのH12、ガイアカラーの012が候補です。`,
+	},
+	gaia: {
+		q: "ガイアカラーの代わりになる他社の塗料は?",
+		a: `ガイアカラー${rows.length}色のうち、他社に対応が見つかっているのは${linked}色です。根拠は同じ規格色の番号か、同じ名前とつやの基本色で、メーカー公式の対応ではありません。たとえば012 つや消しブラックは、Mr.カラーのC33、水性ホビーカラーのH12が候補です。`,
+	},
+};
+const qa = QA[brand.slug];
 Astro.response.headers.set("Cache-Control", "public, max-age=3600");
 ---
 
@@ -25,7 +46,8 @@ Astro.response.headers.set("Cache-Control", "public, max-age=3600");
 		<div class="frame">
 			<p class="eyebrow">Paint chart</p>
 			<h1 class="intro__title">{brand.label}の対応表</h1>
-			<p class="intro__lead">
+			<AnswerBox q={qa.q}>{qa.a}</AnswerBox>
+			<p class="meta-line">
 				{brand.full}の{rows.length}色です。このうち{linked}色に、{others}の対応する番号があります。印のない番号は公式の対応、「規格色」は同じ規格色、「名前」は同じ名前の基本色です。
 			</p>
 			<nav class="brand-tabs" aria-label="軸にする塗料">

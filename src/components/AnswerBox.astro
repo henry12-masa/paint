@@ -1,0 +1,12 @@
+---
+/** ページの最初に置く「質問と短い答え」。答えだけを抜き出しても意味が通る文にする */
+interface Props {
+	q: string;
+}
+const { q } = Astro.props;
+---
+
+<div class="answer">
+	<h2 class="answer__q">{q}</h2>
+	<p class="answer__a"><slot /></p>
+</div>

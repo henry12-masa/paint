@@ -1,6 +1,7 @@
 ---
 import { getEmDashCollection, getSiteSettings, getTermsForEntries } from "emdash";
 import Base from "../layouts/Base.astro";
+import AnswerBox from "../components/AnswerBox.astro";
 import PostCard from "../components/PostCard.astro";
 import { BRANDS, FAMILIES, loadPaints } from "../lib/paints";
 import { resolveBlogSiteIdentity } from "../utils/site-identity";
@@ -26,7 +27,9 @@ const fams = FAMILIES.filter((f) => data.paints.some((p) => p.fam === f.slug && 
 		<div class="frame">
 			<p class="eyebrow">{BRANDS.map((b) => b.label).join(" / ")}</p>
 			<h1 class="intro__title">模型用塗料の色番号対応表</h1>
-			<p class="intro__lead">説明書の指定色が手元の塗料と違っても、番号を入れれば代わりの候補がわかります。{total.toLocaleString()}色を収録し、対応には「公式」「同じ規格色」「同じ名前」の根拠を付けています。</p>
+			<AnswerBox q="説明書の塗料番号を、別の塗料の番号に置き換えるには?">
+				説明書の番号を下の欄に入れると、ほかの塗料の候補がわかります。たとえばMr.カラーのC33(つや消しブラック)なら、水性ホビーカラーはH12、タミヤはXF-1かLP-3、ガイアカラーは012です。{total.toLocaleString()}色を収録し、対応には「公式」「同じ規格色」「同じ名前」の根拠を付けています。
+			</AnswerBox>
 			<form class="finder" data-finder role="search">
 				<div class="finder__row">
 					<input type="search" placeholder="番号か色名(例: C33、XF-1、RLM74)" aria-label="色番号か色名" autocomplete="off" data-finder-input />

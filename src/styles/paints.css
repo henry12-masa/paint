@@ -301,3 +301,8 @@ a.chip:hover .chip__no { text-decoration: underline; color: var(--color-brand); 
 .nowrap {
 	white-space: nowrap;
 }
+
+/* ページの最初の「質問と短い答え」 */
+.answer { max-width: 46rem; margin-top: 1rem; }
+.answer__q { margin: 0; font-size: 1.0625rem; font-weight: 600; line-height: 1.6; }
+.answer__a { margin: 0.35rem 0 0; color: var(--color-text-secondary); font-size: 1rem; line-height: 1.9; }
