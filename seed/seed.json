@@ -20219,86 +20219,81 @@
 						"beginner"
 					]
 				}
-			}
-		],
-		"pages": [
+			},
 			{
-				"id": "page-about",
-				"slug": "about",
+				"id": "post-green-colors",
+				"slug": "green-colors",
 				"status": "published",
 				"data": {
-					"title": "このサイトについて",
+					"title": "緑を塗りたいときの番号。基本の緑・黄緑・濃い緑・つや消しの緑",
+					"excerpt": "緑は、基本色と飛行機・戦車用の色で番号が大きく分かれます。はじめて緑を選ぶ人向けに、各社の基本の緑と、黄緑・濃い緑・つや消しの緑の番号をまとめました。",
 					"content": [
 						{
 							"_type": "block",
 							"_key": "k1z9",
 							"style": "normal",
-							"markDefs": [],
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k1zb",
+									"href": "/posts/paint-types"
+								}
+							],
 							"children": [
 								{
 									"_type": "span",
 									"_key": "k1za",
-									"text": "「塗り継ぐ」は、プラモデルなどに使う模型用塗料の色番号を、メーカーをまたいで調べるためのサイトです。説明書で指定された塗料が手元にないとき、手持ちの塗料で塗りたいときに使ってください。どのメーカーとも関係のない個人運営のサイトで、メーカーの公式情報ではありません。",
+									"text": "緑は、塗料の種類がとても多い色です。ただし、その多くは飛行機や戦車のための色で、名前に「グリーン」と付いていても用途が決まっています。まず各社の「基本の緑」を決め、そこから明るさとつやで選び分けると迷いにくくなります。塗料の種類の違いは",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k1zc",
+									"text": "『ラッカー・水性・アクリル・エナメルの違いと、重ね塗りの順番』",
+									"marks": [
+										"k1zb"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k1zd",
+									"text": "にあります。",
 									"marks": []
 								}
 							]
 						},
 						{
 							"_type": "block",
-							"_key": "k1zb",
+							"_key": "k1ze",
 							"style": "h2",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k1zc",
-									"text": "収録している塗料",
+									"_key": "k1zf",
+									"text": "各社の基本の緑",
 									"marks": []
 								}
 							]
 						},
 						{
 							"_type": "block",
-							"_key": "k1zd",
+							"_key": "k1zg",
 							"style": "normal",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k1ze",
-									"text": "Mr.カラー、水性ホビーカラー(GSIクレオス)",
-									"marks": []
-								}
-							],
-							"listItem": "bullet",
-							"level": 1
-						},
-						{
-							"_type": "block",
-							"_key": "k1zf",
-							"style": "normal",
-							"markDefs": [],
-							"children": [
-								{
-									"_type": "span",
-									"_key": "k1zg",
-									"text": "タミヤカラー ラッカー(LP)、アクリル・エナメル(X・XF)、タミヤスプレー(TS)、エアーモデルスプレー(AS)(タミヤ)",
-									"marks": []
-								}
-							],
-							"listItem": "bullet",
-							"level": 1
-						},
-						{
-							"_type": "block",
-							"_key": "k1zh",
-							"style": "normal",
-							"markDefs": [],
-							"children": [
+									"_key": "k1zh",
+									"text": "Mr.カラー",
+									"marks": [
+										"strong"
+									]
+								},
 								{
 									"_type": "span",
 									"_key": "k1zi",
-									"text": "ガイアカラー(ガイアノーツ)",
+									"text": " C6 グリーン(緑)(光沢、ラッカー)",
 									"marks": []
 								}
 							],
@@ -20314,6 +20309,845 @@
 								{
 									"_type": "span",
 									"_key": "k1zk",
+									"text": "水性ホビーカラー",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k1zl",
+									"text": " H6 グリーン(緑)(光沢)",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k1zm",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1zn",
+									"text": "タミヤ",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k1zo",
+									"text": " X-5 グリーン(光沢、アクリル・エナメル)",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k1zp",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k1zr",
+									"href": "/posts/how-to-read-chart"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1zq",
+									"text": "C6とH6は、GSIクレオスのカラーチャートで近似色として結ばれていて、用途はどちらも「基本色」です。X-5は、名前とつやが同じ基本色として並べています(対応の段階は",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k1zs",
+									"text": "『塗料の対応表の読み方。「公式」「規格色」「名前」の違い』",
+									"marks": [
+										"k1zr"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k1zt",
+									"text": ")。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k1zu",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1zv",
+									"text": "ガイアカラーには、013 ビリジアングリーン、018 エメラルドグリーン、036 純色グリーン(いずれも光沢)があります。他社の色との公式の対応はありません。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k1zw",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1zx",
+									"text": "明るい緑(黄緑)",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k1zy",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k1zz",
+									"text": "黄緑:C64 ルマングリーン(黄緑)↔ H16 イエローグリーン(黄緑)(光沢、用途は「基本色・自動車」)",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k200",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k201",
+									"text": "デイトナグリーン:C66 ↔ H26(光沢、用途は「基本色・自動車」)",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k202",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k203",
+									"text": "タミヤの X-15 ライトグリーン、X-28 パークグリーン(どちらも光沢)は、ほかの塗料との対応がありません",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k204",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k205",
+									"text": "水性ホビーカラーだけにある緑",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k206",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k207",
+									"text": "次の色は、どれも光沢で用途は「基本色」ですが、ほかの塗料との対応がありません。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k208",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k209",
+									"text": "H31 ホワイトグリーン、H41 ペールグリーン",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k20a",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k20b",
+									"text": "H46 エメラルドグリーン、H50 よもぎ色",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k20c",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k20d",
+									"text": "H36 ダークグリーン",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k20e",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k20f",
+									"text": "つや消しの緑",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k20g",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k20i",
+									"href": "/posts/gloss-first"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k20h",
+									"text": "光沢の緑とつや消しの緑は、別の番号です(",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k20j",
+									"text": "『色より先につやを合わせる。光沢・半光沢・つや消しの置き換え』",
+									"marks": [
+										"k20i"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k20k",
+									"text": ")。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k20l",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k20m",
+									"text": "タミヤ",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k20n",
+									"text": " XF-5 フラットグリーン、XF-4 イエローグリーン、XF-26 ディープグリーン(いずれもつや消し)",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k20o",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k20p",
+									"text": "飛行機・戦車の緑は別の番号",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k20q",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k20r",
+									"text": "模型の説明書に出てくる濃い緑は、用途の決まった色であることがよくあります。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k20s",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k20u",
+									"href": "/posts/japanese-aircraft-colors"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k20t",
+									"text": "日本の陸海軍機の暗緑色・濃緑色:",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k20v",
+									"text": "『日本の陸海軍機の色。暗緑色・明灰白色・灰緑色の番号』",
+									"marks": [
+										"k20u"
+									]
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k20w",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k20y",
+									"href": "/posts/rlm-colors"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k20x",
+									"text": "ドイツ機のRLM70・RLM71など:",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k20z",
+									"text": "『ドイツ機のRLM色を塗料の番号で引く。RLM02からRLM83まで』",
+									"marks": [
+										"k20y"
+									]
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k210",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k212",
+									"href": "/posts/us-army-wwii-colors"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k211",
+									"text": "アメリカ陸軍のオリーブドラブ:",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k213",
+									"text": "『第二次大戦のアメリカ陸軍の色。オリーブドラブとニュートラルグレー』",
+									"marks": [
+										"k212"
+									]
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k214",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k216",
+									"href": "/posts/jgsdf-colors"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k215",
+									"text": "陸上自衛隊の濃緑色:",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k217",
+									"text": "『陸上自衛隊の車両の色。濃緑色・茶色・OD色の番号』",
+									"marks": [
+										"k216"
+									]
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k218",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k219",
+									"text": "透明・蛍光・メタリックの緑",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k21a",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k21c",
+									"href": "/posts/clear-colors"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k21b",
+									"text": "クリアーグリーン:C138 ↔ H94(",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k21d",
+									"text": "『クリアー塗料の番号の対応。透明・色付き・つや調整用』",
+									"marks": [
+										"k21c"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k21e",
+									"text": ")",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k21f",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k21h",
+									"href": "/posts/fluorescent-pearl"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k21g",
+									"text": "蛍光グリーン:C175 ↔ H100(",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k21i",
+									"text": "『蛍光色とパールの番号。対応があるのはごく一部』",
+									"marks": [
+										"k21h"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k21j",
+									"text": ")",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k21k",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k21m",
+									"href": "/posts/metallic-colors"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k21l",
+									"text": "メタリックグリーン:C77 ↔ H89(",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k21n",
+									"text": "『シルバー・ゴールド・ガンメタルの番号の対応。メタリック塗料の探し方』",
+									"marks": [
+										"k21m"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k21o",
+									"text": ")",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k21p",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k21q",
+									"text": "はじめての1本",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k21r",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k21t",
+									"href": "/posts/first-basic-colors"
+								},
+								{
+									"_type": "link",
+									"_key": "k21w",
+									"href": "/posts/blue-colors"
+								},
+								{
+									"_type": "link",
+									"_key": "k21z",
+									"href": "/posts/yellow-colors"
+								},
+								{
+									"_type": "link",
+									"_key": "k222",
+									"href": "/paint/mrcolor/C6"
+								},
+								{
+									"_type": "link",
+									"_key": "k225",
+									"href": "/paint/hobby/H6"
+								},
+								{
+									"_type": "link",
+									"_key": "k228",
+									"href": "/paint/tamiya/X-5"
+								},
+								{
+									"_type": "link",
+									"_key": "k22b",
+									"href": "/paint/gaia/018"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k21s",
+									"text": "使う塗料の種類の基本の緑を1本、が出発点です。ほかの基本の色のそろえ方は",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k21u",
+									"text": "『はじめにそろえる基本の12色。Mr.カラー・水性ホビーカラー・タミヤの番号』",
+									"marks": [
+										"k21t"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k21v",
+									"text": "、青は",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k21x",
+									"text": "『青を塗りたいときの番号。基本の青・空色・紺色・つや消しの青』",
+									"marks": [
+										"k21w"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k21y",
+									"text": "、黄色は",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k220",
+									"text": "『黄色を塗りたいときの番号。基本の黄色・クリーム・つや消し・ダークイエロー』",
+									"marks": [
+										"k21z"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k221",
+									"text": "にあります。各色のページで対応と出典を確かめられます(",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k223",
+									"text": "C6",
+									"marks": [
+										"k222"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k224",
+									"text": "、",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k226",
+									"text": "H6",
+									"marks": [
+										"k225"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k227",
+									"text": "、",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k229",
+									"text": "X-5",
+									"marks": [
+										"k228"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k22a",
+									"text": "、",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k22c",
+									"text": "018",
+									"marks": [
+										"k22b"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k22d",
+									"text": ")。",
+									"marks": []
+								}
+							]
+						}
+					]
+				},
+				"bylines": [
+					{
+						"byline": "byline-editorial"
+					}
+				],
+				"taxonomies": {
+					"category": [
+						"use"
+					],
+					"tag": [
+						"beginner"
+					]
+				}
+			}
+		],
+		"pages": [
+			{
+				"id": "page-about",
+				"slug": "about",
+				"status": "published",
+				"data": {
+					"title": "このサイトについて",
+					"content": [
+						{
+							"_type": "block",
+							"_key": "k22e",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k22f",
+									"text": "「塗り継ぐ」は、プラモデルなどに使う模型用塗料の色番号を、メーカーをまたいで調べるためのサイトです。説明書で指定された塗料が手元にないとき、手持ちの塗料で塗りたいときに使ってください。どのメーカーとも関係のない個人運営のサイトで、メーカーの公式情報ではありません。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k22g",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k22h",
+									"text": "収録している塗料",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k22i",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k22j",
+									"text": "Mr.カラー、水性ホビーカラー(GSIクレオス)",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k22k",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k22l",
+									"text": "タミヤカラー ラッカー(LP)、アクリル・エナメル(X・XF)、タミヤスプレー(TS)、エアーモデルスプレー(AS)(タミヤ)",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k22m",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k22n",
+									"text": "ガイアカラー(ガイアノーツ)",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k22o",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k22p",
 									"text": "番号と色名、つやは、各メーカーの公式サイトや公式カタログから集めています。色ごとのページに出典のリンクを載せています。",
 									"marks": []
 								}
@@ -20321,13 +21155,13 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k1zl",
+							"_key": "k22q",
 							"style": "h2",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k1zm",
+									"_key": "k22r",
 									"text": "対応の根拠",
 									"marks": []
 								}
@@ -20335,13 +21169,13 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k1zn",
+							"_key": "k22s",
 							"style": "normal",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k1zo",
+									"_key": "k22t",
 									"text": "対応は、次の3つの根拠に分けて載せています。推測で「近い色」は作っていません。",
 									"marks": []
 								}
@@ -20349,13 +21183,13 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k1zp",
+							"_key": "k22u",
 							"style": "normal",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k1zq",
+									"_key": "k22v",
 									"text": "公式の対応",
 									"marks": [
 										"strong"
@@ -20363,7 +21197,7 @@
 								},
 								{
 									"_type": "span",
-									"_key": "k1zr",
+									"_key": "k22w",
 									"text": ":Mr.カラーの色見本に書かれた水性ホビーカラーの近似色と、タミヤが公開している自社の塗料どうしの互換表です。",
 									"marks": []
 								}
@@ -20373,13 +21207,13 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k1zs",
+							"_key": "k22x",
 							"style": "normal",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k1zt",
+									"_key": "k22y",
 									"text": "同じ規格色",
 									"marks": [
 										"strong"
@@ -20387,7 +21221,7 @@
 								},
 								{
 									"_type": "span",
-									"_key": "k1zu",
+									"_key": "k22z",
 									"text": ":色名にRLMやFSなど同じ規格の番号を持つ色どうしです。",
 									"marks": []
 								}
@@ -20397,13 +21231,13 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k1zv",
+							"_key": "k230",
 							"style": "normal",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k1zw",
+									"_key": "k231",
 									"text": "同じ名前の基本色",
 									"marks": [
 										"strong"
@@ -20411,7 +21245,7 @@
 								},
 								{
 									"_type": "span",
-									"_key": "k1zx",
+									"_key": "k232",
 									"text": ":ホワイトやシルバーなどの基本色で、名前とつやが同じものどうしです。いちばん弱い目安です。",
 									"marks": []
 								}
@@ -20421,33 +21255,33 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k1zy",
+							"_key": "k233",
 							"style": "normal",
 							"markDefs": [
 								{
 									"_type": "link",
-									"_key": "k200",
+									"_key": "k235",
 									"href": "/posts/how-to-read-chart"
 								}
 							],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k1zz",
+									"_key": "k234",
 									"text": "根拠の考え方は",
 									"marks": []
 								},
 								{
 									"_type": "span",
-									"_key": "k201",
+									"_key": "k236",
 									"text": "『塗料の対応表の読み方。「公式」「規格色」「名前」の違い』",
 									"marks": [
-										"k200"
+										"k235"
 									]
 								},
 								{
 									"_type": "span",
-									"_key": "k202",
+									"_key": "k237",
 									"text": "で詳しく説明しています。",
 									"marks": []
 								}
@@ -20455,13 +21289,13 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k203",
+							"_key": "k238",
 							"style": "h2",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k204",
+									"_key": "k239",
 									"text": "色の系統と色の表示",
 									"marks": []
 								}
@@ -20469,13 +21303,13 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k205",
+							"_key": "k23a",
 							"style": "normal",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k206",
+									"_key": "k23b",
 									"text": "赤、青などの系統は、色名から機械的に分けています。色ごとのページやビンの絵の色は系統の代表色で、その塗料の実際の色ではありません。塗料の色を画面で正しく見せることはできないので、色見本や実物で確かめてください。",
 									"marks": []
 								}
@@ -20483,13 +21317,13 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k207",
+							"_key": "k23c",
 							"style": "h2",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k208",
+									"_key": "k23d",
 									"text": "ご注意",
 									"marks": []
 								}
@@ -20497,33 +21331,33 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k209",
+							"_key": "k23e",
 							"style": "normal",
 							"markDefs": [
 								{
 									"_type": "link",
-									"_key": "k20b",
+									"_key": "k23g",
 									"href": "/report"
 								}
 							],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k20a",
+									"_key": "k23f",
 									"text": "対応はいずれも目安で、同じ色に仕上がることを保証するものではありません。塗料は下地、薄め方、重ねる回数でも見え方が変わります。大事なパーツに塗る前に試し塗りをしてください。メーカーの品ぞろえは変わることがあり、廃番になった色が残っている場合もあります。誤りを見つけたときは、",
 									"marks": []
 								},
 								{
 									"_type": "span",
-									"_key": "k20c",
+									"_key": "k23h",
 									"text": "報告フォーム",
 									"marks": [
-										"k20b"
+										"k23g"
 									]
 								},
 								{
 									"_type": "span",
-									"_key": "k20d",
+									"_key": "k23i",
 									"text": "からお知らせいただけると助かります。",
 									"marks": []
 								}
