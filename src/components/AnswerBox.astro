@@ -1,12 +1,13 @@
 ---
-/** ページの最初に置く「質問と短い答え」。答えだけを抜き出しても意味が通る文にする */
+/** ページの最初に置く「質問と短い答え」。答えだけを抜き出しても意味が通る文にする。
+ * google-anno-skip は、AdSense が文中に広告リンクを差し込むのを防ぐ公式のクラス */
 interface Props {
 	q: string;
 }
 const { q } = Astro.props;
 ---
 
-<div class="answer">
+<div class="answer google-anno-skip">
 	<h2 class="answer__q">{q}</h2>
 	<p class="answer__a"><slot /></p>
 </div>
