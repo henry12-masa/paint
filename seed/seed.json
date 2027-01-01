@@ -21739,15 +21739,14 @@
 						"beginner"
 					]
 				}
-			}
-		],
-		"pages": [
+			},
 			{
-				"id": "page-about",
-				"slug": "about",
+				"id": "post-nato-camouflage-colors",
+				"slug": "nato-camouflage-colors",
 				"status": "published",
 				"data": {
-					"title": "このサイトについて",
+					"title": "NATO3色迷彩の塗料の番号。グリーン・ブラウン・ブラックをメーカー別に",
+					"excerpt": "現代の戦車や車両で使うNATO3色迷彩の緑・茶・黒を、タミヤ・Mr.カラー・ガイアカラーの番号で並べました。塗料の種類とつやの違い、メーカーをまたぐときの注意もまとめています。",
 					"content": [
 						{
 							"_type": "block",
@@ -21758,7 +21757,7 @@
 								{
 									"_type": "span",
 									"_key": "k250",
-									"text": "「塗り継ぐ」は、プラモデルなどに使う模型用塗料の色番号を、メーカーをまたいで調べるためのサイトです。説明書で指定された塗料が手元にないとき、手持ちの塗料で塗りたいときに使ってください。どのメーカーとも関係のない個人運営のサイトで、メーカーの公式情報ではありません。",
+									"text": "NATO3色迷彩は、緑・茶・黒の3色で塗る迷彩です。模型用塗料では、タミヤ・Mr.カラー・ガイアカラーに、この3色がそろっています。",
 									"marks": []
 								}
 							]
@@ -21772,7 +21771,7 @@
 								{
 									"_type": "span",
 									"_key": "k252",
-									"text": "収録している塗料",
+									"text": "番号の一覧",
 									"marks": []
 								}
 							]
@@ -21786,12 +21785,12 @@
 								{
 									"_type": "span",
 									"_key": "k254",
-									"text": "Mr.カラー、水性ホビーカラー(GSIクレオス)",
-									"marks": []
+									"text": "緑",
+									"marks": [
+										"strong"
+									]
 								}
-							],
-							"listItem": "bullet",
-							"level": 1
+							]
 						},
 						{
 							"_type": "block",
@@ -21802,7 +21801,7 @@
 								{
 									"_type": "span",
 									"_key": "k256",
-									"text": "タミヤカラー ラッカー(LP)、アクリル・エナメル(X・XF)、タミヤスプレー(TS)、エアーモデルスプレー(AS)(タミヤ)",
+									"text": "タミヤ:XF-67 NATOグリーン(アクリル)、LP-58(ラッカー)、TS-61(スプレー)",
 									"marks": []
 								}
 							],
@@ -21818,7 +21817,7 @@
 								{
 									"_type": "span",
 									"_key": "k258",
-									"text": "ガイアカラー(ガイアノーツ)",
+									"text": "Mr.カラー:C519 ブロンセグリュン RAL6031",
 									"marks": []
 								}
 							],
@@ -21834,22 +21833,26 @@
 								{
 									"_type": "span",
 									"_key": "k25a",
-									"text": "番号と色名、つやは、各メーカーの公式サイトや公式カタログから集めています。色ごとのページに出典のリンクを載せています。",
+									"text": "ガイアカラー:TL-001 NATOグリーン",
 									"marks": []
 								}
-							]
+							],
+							"listItem": "bullet",
+							"level": 1
 						},
 						{
 							"_type": "block",
 							"_key": "k25b",
-							"style": "h2",
+							"style": "normal",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
 									"_key": "k25c",
-									"text": "対応の根拠",
-									"marks": []
+									"text": "茶",
+									"marks": [
+										"strong"
+									]
 								}
 							]
 						},
@@ -21862,10 +21865,12 @@
 								{
 									"_type": "span",
 									"_key": "k25e",
-									"text": "対応は、次の3つの根拠に分けて載せています。推測で「近い色」は作っていません。",
+									"text": "タミヤ:XF-68 NATOブラウン(アクリル)、LP-59(ラッカー)、TS-62(スプレー)",
 									"marks": []
 								}
-							]
+							],
+							"listItem": "bullet",
+							"level": 1
 						},
 						{
 							"_type": "block",
@@ -21876,15 +21881,7 @@
 								{
 									"_type": "span",
 									"_key": "k25g",
-									"text": "公式の対応",
-									"marks": [
-										"strong"
-									]
-								},
-								{
-									"_type": "span",
-									"_key": "k25h",
-									"text": ":Mr.カラーの色見本に書かれた水性ホビーカラーの近似色と、タミヤが公開している自社の塗料どうしの互換表です。",
+									"text": "Mr.カラー:C520 レーダァブラオン RAL8027",
 									"marks": []
 								}
 							],
@@ -21893,27 +21890,35 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k25i",
+							"_key": "k25h",
 							"style": "normal",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k25j",
-									"text": "同じ規格色",
-									"marks": [
-										"strong"
-									]
-								},
-								{
-									"_type": "span",
-									"_key": "k25k",
-									"text": ":色名にRLMやFSなど同じ規格の番号を持つ色どうしです。",
+									"_key": "k25i",
+									"text": "ガイアカラー:TL-002 NATOブラウン",
 									"marks": []
 								}
 							],
 							"listItem": "bullet",
 							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k25j",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k25k",
+									"text": "黒",
+									"marks": [
+										"strong"
+									]
+								}
+							]
 						},
 						{
 							"_type": "block",
@@ -21924,15 +21929,7 @@
 								{
 									"_type": "span",
 									"_key": "k25m",
-									"text": "同じ名前の基本色",
-									"marks": [
-										"strong"
-									]
-								},
-								{
-									"_type": "span",
-									"_key": "k25n",
-									"text": ":ホワイトやシルバーなどの基本色で、名前とつやが同じものどうしです。いちばん弱い目安です。",
+									"text": "タミヤ:XF-69 NATOブラック(アクリル)、LP-60(ラッカー)、TS-63(スプレー)",
 									"marks": []
 								}
 							],
@@ -21941,34 +21938,46 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k25o",
+							"_key": "k25n",
 							"style": "normal",
-							"markDefs": [
-								{
-									"_type": "link",
-									"_key": "k25q",
-									"href": "/posts/how-to-read-chart"
-								}
-							],
+							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k25p",
-									"text": "根拠の考え方は",
+									"_key": "k25o",
+									"text": "Mr.カラー:C521 テーアシュバルツ RAL9021",
 									"marks": []
-								},
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k25p",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
 								{
 									"_type": "span",
-									"_key": "k25r",
-									"text": "『塗料の対応表の読み方。「公式」「規格色」「名前」の違い』",
-									"marks": [
-										"k25q"
-									]
-								},
+									"_key": "k25q",
+									"text": "ガイアカラー:TL-003 NATOブラック",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k25r",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
 								{
 									"_type": "span",
 									"_key": "k25s",
-									"text": "で詳しく説明しています。",
+									"text": "Mr.カラーの3色は、名前に「NATO」と書かれていません。GSIクレオスのカラーチャートでは、用途が「NATO軍・ドイツ連邦軍戦車色」となっています。お店では番号で探すと確実です。",
 									"marks": []
 								}
 							]
@@ -21982,7 +21991,7 @@
 								{
 									"_type": "span",
 									"_key": "k25u",
-									"text": "色の系統と色の表示",
+									"text": "塗料の種類とつや",
 									"marks": []
 								}
 							]
@@ -21996,6 +22005,677 @@
 								{
 									"_type": "span",
 									"_key": "k25w",
+									"text": "タミヤ:つや消し。アクリル・ラッカー・スプレーの3種類から選べます。XF-67〜XF-69にエナメル版はありません",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k25x",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k25y",
+									"text": "Mr.カラー:つや消しのラッカー",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k25z",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k260",
+									"text": "ガイアカラー:半光沢のラッカー",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k261",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k263",
+									"href": "/posts/gloss-first"
+								},
+								{
+									"_type": "link",
+									"_key": "k266",
+									"href": "/posts/paint-types"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k262",
+									"text": "ガイアカラーだけつやが違います。つやをそろえる考え方は",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k264",
+									"text": "『色より先につやを合わせる。光沢・半光沢・つや消しの置き換え』",
+									"marks": [
+										"k263"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k265",
+									"text": "、塗料の種類の違いは",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k267",
+									"text": "『ラッカー・水性・アクリル・エナメルの違いと、重ね塗りの順番』",
+									"marks": [
+										"k266"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k268",
+									"text": "にあります。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k269",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k26a",
+									"text": "置き換えてよい番号、確かめたい番号",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k26b",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k26c",
+									"text": "タミヤどうしは、公式の互換表に対応があります。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k26d",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k26e",
+									"text": "XF-67 ↔ LP-58 ↔ TS-61",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k26f",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k26g",
+									"text": "XF-68 ↔ LP-59 ↔ TS-62",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k26h",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k26i",
+									"text": "XF-69 ↔ LP-60 ↔ TS-63",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k26j",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k26k",
+									"text": "一方、タミヤ・Mr.カラー・ガイアカラーのあいだには、メーカーの資料に対応がありません。Mr.カラーにはRALの番号が付いていますが、タミヤとガイアカラーの3色には、このサイトで確かめた資料にRALの番号が見当たらないためです。用途は同じでも、同じ色とは言い切れません。このサイトでも結んでいません。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k26l",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k26m",
+									"text": "迷彩は3色が並ぶので、メーカーを混ぜると色みやつやの差が見えることがあります。1つのメーカーで3色そろえるのが無難です。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k26n",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k26o",
+									"text": "水性ホビーカラーの場合",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k26p",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k26q",
+									"text": "水性ホビーカラーには、用途がNATOの戦車色となっている色がありません。水性の塗料なら、タミヤのアクリルで3色がそろいます。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k26r",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k26s",
+									"text": "よく似た名前の色に注意",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k26t",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k26v",
+									"href": "/posts/jgsdf-colors"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k26u",
+									"text": "陸上自衛隊の濃緑色・茶色は、NATOの3色とは別の番号です(",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k26w",
+									"text": "『陸上自衛隊の車両の色。濃緑色・茶色・OD色の番号』",
+									"marks": [
+										"k26v"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k26x",
+									"text": ")",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k26y",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k270",
+									"href": "/posts/german-tank-colors"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k26z",
+									"text": "第二次大戦のドイツ戦車の色も別です(",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k271",
+									"text": "『ドイツ戦車のダークイエロー・ダークグリーン・レッドブラウン。各社の番号』",
+									"marks": [
+										"k270"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k272",
+									"text": ")",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k273",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k275",
+									"href": "/standard"
+								},
+								{
+									"_type": "link",
+									"_key": "k278",
+									"href": "/paint/tamiya/XF-67"
+								},
+								{
+									"_type": "link",
+									"_key": "k27b",
+									"href": "/paint/mrcolor/C519"
+								},
+								{
+									"_type": "link",
+									"_key": "k27e",
+									"href": "/paint/gaia/TL-001"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k274",
+									"text": "RALの番号から探すときは",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k276",
+									"text": "規格色から引く",
+									"marks": [
+										"k275"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k277",
+									"text": "が使えます。各色の出典は色のページにあります(",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k279",
+									"text": "XF-67",
+									"marks": [
+										"k278"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k27a",
+									"text": "、",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k27c",
+									"text": "C519",
+									"marks": [
+										"k27b"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k27d",
+									"text": "、",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k27f",
+									"text": "TL-001",
+									"marks": [
+										"k27e"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k27g",
+									"text": ")。",
+									"marks": []
+								}
+							]
+						}
+					]
+				},
+				"bylines": [
+					{
+						"byline": "byline-editorial"
+					}
+				],
+				"taxonomies": {
+					"category": [
+						"convert"
+					],
+					"tag": []
+				}
+			}
+		],
+		"pages": [
+			{
+				"id": "page-about",
+				"slug": "about",
+				"status": "published",
+				"data": {
+					"title": "このサイトについて",
+					"content": [
+						{
+							"_type": "block",
+							"_key": "k27h",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k27i",
+									"text": "「塗り継ぐ」は、プラモデルなどに使う模型用塗料の色番号を、メーカーをまたいで調べるためのサイトです。説明書で指定された塗料が手元にないとき、手持ちの塗料で塗りたいときに使ってください。どのメーカーとも関係のない個人運営のサイトで、メーカーの公式情報ではありません。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k27j",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k27k",
+									"text": "収録している塗料",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k27l",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k27m",
+									"text": "Mr.カラー、水性ホビーカラー(GSIクレオス)",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k27n",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k27o",
+									"text": "タミヤカラー ラッカー(LP)、アクリル・エナメル(X・XF)、タミヤスプレー(TS)、エアーモデルスプレー(AS)(タミヤ)",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k27p",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k27q",
+									"text": "ガイアカラー(ガイアノーツ)",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k27r",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k27s",
+									"text": "番号と色名、つやは、各メーカーの公式サイトや公式カタログから集めています。色ごとのページに出典のリンクを載せています。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k27t",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k27u",
+									"text": "対応の根拠",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k27v",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k27w",
+									"text": "対応は、次の3つの根拠に分けて載せています。推測で「近い色」は作っていません。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k27x",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k27y",
+									"text": "公式の対応",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k27z",
+									"text": ":Mr.カラーの色見本に書かれた水性ホビーカラーの近似色と、タミヤが公開している自社の塗料どうしの互換表です。",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k280",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k281",
+									"text": "同じ規格色",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k282",
+									"text": ":色名にRLMやFSなど同じ規格の番号を持つ色どうしです。",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k283",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k284",
+									"text": "同じ名前の基本色",
+									"marks": [
+										"strong"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k285",
+									"text": ":ホワイトやシルバーなどの基本色で、名前とつやが同じものどうしです。いちばん弱い目安です。",
+									"marks": []
+								}
+							],
+							"listItem": "bullet",
+							"level": 1
+						},
+						{
+							"_type": "block",
+							"_key": "k286",
+							"style": "normal",
+							"markDefs": [
+								{
+									"_type": "link",
+									"_key": "k288",
+									"href": "/posts/how-to-read-chart"
+								}
+							],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k287",
+									"text": "根拠の考え方は",
+									"marks": []
+								},
+								{
+									"_type": "span",
+									"_key": "k289",
+									"text": "『塗料の対応表の読み方。「公式」「規格色」「名前」の違い』",
+									"marks": [
+										"k288"
+									]
+								},
+								{
+									"_type": "span",
+									"_key": "k28a",
+									"text": "で詳しく説明しています。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k28b",
+							"style": "h2",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k28c",
+									"text": "色の系統と色の表示",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "k28d",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "k28e",
 									"text": "赤、青などの系統は、色名から機械的に分けています。色ごとのページやビンの絵の色は系統の代表色で、その塗料の実際の色ではありません。塗料の色を画面で正しく見せることはできないので、色見本や実物で確かめてください。",
 									"marks": []
 								}
@@ -22003,13 +22683,13 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k25x",
+							"_key": "k28f",
 							"style": "h2",
 							"markDefs": [],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k25y",
+									"_key": "k28g",
 									"text": "ご注意",
 									"marks": []
 								}
@@ -22017,33 +22697,33 @@
 						},
 						{
 							"_type": "block",
-							"_key": "k25z",
+							"_key": "k28h",
 							"style": "normal",
 							"markDefs": [
 								{
 									"_type": "link",
-									"_key": "k261",
+									"_key": "k28j",
 									"href": "/report"
 								}
 							],
 							"children": [
 								{
 									"_type": "span",
-									"_key": "k260",
+									"_key": "k28i",
 									"text": "対応はいずれも目安で、同じ色に仕上がることを保証するものではありません。塗料は下地、薄め方、重ねる回数でも見え方が変わります。大事なパーツに塗る前に試し塗りをしてください。メーカーの品ぞろえは変わることがあり、廃番になった色が残っている場合もあります。誤りを見つけたときは、",
 									"marks": []
 								},
 								{
 									"_type": "span",
-									"_key": "k262",
+									"_key": "k28k",
 									"text": "報告フォーム",
 									"marks": [
-										"k261"
+										"k28j"
 									]
 								},
 								{
 									"_type": "span",
-									"_key": "k263",
+									"_key": "k28l",
 									"text": "からお知らせいただけると助かります。",
 									"marks": []
 								}
